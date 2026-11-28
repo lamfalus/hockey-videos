@@ -124938,6 +124938,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64989"
   },
   {
+    "gameId": 63910,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Cupertino Cougars 12A",
+    "home": "Tri-Valley Lady Blue Devils 12AAA",
+    "awayGoals": 4,
+    "homeGoals": 4,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63910"
+  },
+  {
     "gameId": 64012,
     "season": 33,
     "date": "2026-11-28",
