@@ -125015,6 +125015,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64599"
   },
   {
+    "gameId": 64600,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "California Surf 16AA",
+    "home": "Junior Reign 16AA-1",
+    "awayGoals": 9,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64600"
+  },
+  {
     "gameId": 64608,
     "season": 33,
     "date": "2026-11-28",
