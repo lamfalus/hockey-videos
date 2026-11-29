@@ -125136,6 +125136,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64593"
   },
   {
+    "gameId": 64612,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "California Surf 18AA",
+    "home": "Arizona Bucks",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "Midget/Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64612"
+  },
+  {
+    "gameId": 64613,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Las Vegas Ice Warriors",
+    "home": "Junior Reign 18AA",
+    "awayGoals": 0,
+    "homeGoals": 6,
+    "level": "Midget/Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64613"
+  },
+  {
     "gameId": 64990,
     "season": 33,
     "date": "2026-11-29",
