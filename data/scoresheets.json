@@ -124971,6 +124971,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64013"
   },
   {
+    "gameId": 64539,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Orange County Hockey Club 14A-2",
+    "home": "California Surf 14AA",
+    "awayGoals": 1,
+    "homeGoals": 5,
+    "level": "14U AA/A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64539"
+  },
+  {
     "gameId": 64592,
     "season": 33,
     "date": "2026-11-28",
