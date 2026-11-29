@@ -124949,6 +124949,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63910"
   },
   {
+    "gameId": 63913,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Tri-Valley Lady Blue Devils 12AAA",
+    "home": "Oakland Bears",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63913"
+  },
+  {
     "gameId": 64012,
     "season": 33,
     "date": "2026-11-28",
@@ -124969,6 +124980,50 @@
     "homeGoals": 5,
     "level": "13U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64013"
+  },
+  {
+    "gameId": 64323,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Los Angeles Jr. Kings",
+    "home": "San Jose Jr. Sharks",
+    "awayGoals": 2,
+    "homeGoals": 5,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64323"
+  },
+  {
+    "gameId": 64324,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Las Vegas Golden Knights",
+    "home": "Los Angeles Jr. Kings",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64324"
+  },
+  {
+    "gameId": 64325,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "San Jose Jr. Sharks",
+    "home": "Phoenix Jr. Coyotes",
+    "awayGoals": 5,
+    "homeGoals": 3,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64325"
+  },
+  {
+    "gameId": 64493,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Junior Reign 14AA-1",
+    "home": "Santa Clarita Jr. Flyers 14AA",
+    "awayGoals": 5,
+    "homeGoals": 4,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64493"
   },
   {
     "gameId": 64539,
