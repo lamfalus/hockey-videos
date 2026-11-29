@@ -125125,6 +125125,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64988"
   },
   {
+    "gameId": 64540,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "California Surf 14AA",
+    "home": "Mavericks Hockey Club 14AA",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "14U AA/A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64540"
+  },
+  {
     "gameId": 64593,
     "season": 33,
     "date": "2026-11-29",
