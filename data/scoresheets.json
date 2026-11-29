@@ -125134,5 +125134,16 @@
     "homeGoals": 0,
     "level": "14U AA/A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64593"
+  },
+  {
+    "gameId": 64990,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Carlsbad United Varsity",
+    "home": "St John Bosco",
+    "awayGoals": 3,
+    "homeGoals": 9,
+    "level": "Midget/Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64990"
   }
 ]
