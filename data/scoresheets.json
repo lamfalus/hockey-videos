@@ -125178,5 +125178,16 @@
     "homeGoals": 9,
     "level": "Midget/Varsity",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64990"
+  },
+  {
+    "gameId": 65190,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Santa Clara Blackhawks 12BB",
+    "home": "San Mateo Black Stars 12BB",
+    "awayGoals": 1,
+    "homeGoals": 5,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65190"
   }
 ]
