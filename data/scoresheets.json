@@ -125125,6 +125125,50 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64988"
   },
   {
+    "gameId": 64326,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Los Angeles Jr. Kings",
+    "home": "Las Vegas Golden Knights",
+    "awayGoals": 4,
+    "homeGoals": 1,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64326"
+  },
+  {
+    "gameId": 64327,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Phoenix Jr. Coyotes",
+    "home": "San Jose Jr. Sharks",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64327"
+  },
+  {
+    "gameId": 64328,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Phoenix Jr. Coyotes",
+    "home": "Los Angeles Jr. Kings",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64328"
+  },
+  {
+    "gameId": 64329,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "San Jose Jr. Sharks",
+    "home": "Las Vegas Golden Knights",
+    "awayGoals": 10,
+    "homeGoals": 2,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64329"
+  },
+  {
     "gameId": 64540,
     "season": 33,
     "date": "2026-11-29",
@@ -125167,6 +125211,17 @@
     "homeGoals": 6,
     "level": "Midget/Varsity",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64613"
+  },
+  {
+    "gameId": 64614,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Carlsbad United Varsity",
+    "home": "St John Bosco",
+    "awayGoals": 1,
+    "homeGoals": 6,
+    "level": "Midget/Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64614"
   },
   {
     "gameId": 64990,
