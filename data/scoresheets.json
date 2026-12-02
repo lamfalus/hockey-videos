@@ -121170,7 +121170,7 @@
     "date": "2026-11-15",
     "away": "SDIA Oilers 18AA",
     "home": "Rose City Pats 18AA",
-    "awayGoals": 0,
+    "awayGoals": 2,
     "homeGoals": 2,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58079"
@@ -122628,6 +122628,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63664"
   },
   {
+    "gameId": 63668,
+    "season": 33,
+    "date": "2026-11-20",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 3,
+    "homeGoals": 4,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63668"
+  },
+  {
     "gameId": 64501,
     "season": 33,
     "date": "2026-11-20",
@@ -123145,6 +123156,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63567"
   },
   {
+    "gameId": 63568,
+    "season": 33,
+    "date": "2026-11-21",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63568"
+  },
+  {
     "gameId": 63612,
     "season": 33,
     "date": "2026-11-21",
@@ -123187,6 +123209,17 @@
     "homeGoals": 2,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63665"
+  },
+  {
+    "gameId": 63670,
+    "season": 33,
+    "date": "2026-11-21",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63670"
   },
   {
     "gameId": 64010,
@@ -124553,6 +124586,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63500"
   },
   {
+    "gameId": 63569,
+    "season": 33,
+    "date": "2026-11-22",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63569"
+  },
+  {
     "gameId": 63602,
     "season": 33,
     "date": "2026-11-22",
@@ -124606,6 +124650,17 @@
     "homeGoals": 5,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63666"
+  },
+  {
+    "gameId": 63671,
+    "season": 33,
+    "date": "2026-11-22",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63671"
   },
   {
     "gameId": 64504,
@@ -124718,6 +124773,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61079"
   },
   {
+    "gameId": 63570,
+    "season": 33,
+    "date": "2026-11-23",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 2,
+    "homeGoals": 0,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63570"
+  },
+  {
     "gameId": 63129,
     "season": 33,
     "date": "2026-11-26",
@@ -124727,6 +124793,17 @@
     "homeGoals": 0,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63129"
+  },
+  {
+    "gameId": 63672,
+    "season": 33,
+    "date": "2026-11-26",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63672"
   },
   {
     "gameId": 63849,
@@ -124749,6 +124826,28 @@
     "homeGoals": 1,
     "level": "12U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64813"
+  },
+  {
+    "gameId": 63673,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 2,
+    "homeGoals": 7,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63673"
+  },
+  {
+    "gameId": 63674,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63674"
   },
   {
     "gameId": 63869,
@@ -124932,10 +125031,21 @@
     "date": "2026-11-27",
     "away": "Away",
     "home": "Los Angeles Jr. Kings 16AA",
-    "awayGoals": 0,
-    "homeGoals": 1,
+    "awayGoals": 2,
+    "homeGoals": 2,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64821"
+  },
+  {
+    "gameId": 64822,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 16AA",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64822"
   },
   {
     "gameId": 64989,
@@ -124947,6 +125057,17 @@
     "homeGoals": 0,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64989"
+  },
+  {
+    "gameId": 63675,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63675"
   },
   {
     "gameId": 63910,
@@ -125114,6 +125235,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64609"
   },
   {
+    "gameId": 64823,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 16AA",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64823"
+  },
+  {
     "gameId": 64987,
     "season": 33,
     "date": "2026-11-28",
@@ -125134,6 +125266,17 @@
     "homeGoals": 3,
     "level": "14U AA/A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64988"
+  },
+  {
+    "gameId": 65244,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65244"
   },
   {
     "gameId": 64326,
@@ -125235,6 +125378,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64614"
   },
   {
+    "gameId": 64824,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 16AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64824"
+  },
+  {
     "gameId": 64990,
     "season": 33,
     "date": "2026-11-29",
@@ -125266,5 +125420,16 @@
     "homeGoals": 2,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65199"
+  },
+  {
+    "gameId": 65245,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65245"
   }
 ]
