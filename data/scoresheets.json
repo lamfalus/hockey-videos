@@ -125004,6 +125004,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64321"
   },
   {
+    "gameId": 64465,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64465"
+  },
+  {
     "gameId": 64492,
     "season": 33,
     "date": "2026-11-27",
@@ -125255,6 +125266,17 @@
     "homeGoals": 3,
     "level": "13U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64325"
+  },
+  {
+    "gameId": 64467,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Santa Clarita Jr. Flyers 14AA",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64467"
   },
   {
     "gameId": 64493,
