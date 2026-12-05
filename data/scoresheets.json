@@ -125596,5 +125596,16 @@
     "homeGoals": 1,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62850"
+  },
+  {
+    "gameId": 62851,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "San Jose Jr. Sharks 14AA",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 6,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62851"
   }
 ]
