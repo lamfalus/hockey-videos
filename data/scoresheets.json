@@ -125741,6 +125741,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62862"
   },
   {
+    "gameId": 62863,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Golden State Elite 14AA",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62863"
+  },
+  {
+    "gameId": 62864,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Tri-Valley Bulls 2 14AA-2",
+    "home": "Empire Hockey Club 14AA",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62864"
+  },
+  {
     "gameId": 65046,
     "season": 33,
     "date": "2026-12-05",
