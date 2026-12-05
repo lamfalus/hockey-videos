@@ -125730,6 +125730,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62861"
   },
   {
+    "gameId": 62862,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Jose Jr. Sharks 14AA",
+    "home": "California Heat 14AA",
+    "awayGoals": 7,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62862"
+  },
+  {
     "gameId": 65046,
     "season": 33,
     "date": "2026-12-05",
