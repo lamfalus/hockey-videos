@@ -125774,6 +125774,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62865"
   },
   {
+    "gameId": 62866,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Tri-Valley Bulls 16AA",
+    "home": "San Diego Jr. Gulls 16AA",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62866"
+  },
+  {
     "gameId": 65046,
     "season": 33,
     "date": "2026-12-05",
