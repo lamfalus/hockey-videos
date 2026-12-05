@@ -125719,6 +125719,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65220"
   },
   {
+    "gameId": 56658,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Jose Jr. Sharks 10B-1",
+    "home": "San Mateo Black Stars 10B-1",
+    "awayGoals": 6,
+    "homeGoals": 2,
+    "level": "10U B East",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56658"
+  },
+  {
+    "gameId": 57640,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Fresno Jr. Monsters Girls 10B",
+    "home": "Oakland Bears 10B",
+    "awayGoals": 0,
+    "homeGoals": 9,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57640"
+  },
+  {
     "gameId": 62861,
     "season": 33,
     "date": "2026-12-05",
@@ -125783,6 +125805,28 @@
     "homeGoals": 2,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62866"
+  },
+  {
+    "gameId": 62867,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Golden State Elite 18AA",
+    "home": "Rose City Pats 18AA",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62867"
+  },
+  {
+    "gameId": 62868,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Orange County Hockey Club 18AA-1",
+    "home": "Oakland Bears 18AA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62868"
   },
   {
     "gameId": 65046,
