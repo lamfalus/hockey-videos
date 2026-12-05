@@ -125706,5 +125706,16 @@
     "homeGoals": 7,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62860"
+  },
+  {
+    "gameId": 65220,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Tri-Valley Lady Blue Devils 14AAA",
+    "awayGoals": 3,
+    "homeGoals": 6,
+    "level": "Girls 14AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65220"
   }
 ]
