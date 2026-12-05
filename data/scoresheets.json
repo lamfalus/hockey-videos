@@ -125673,5 +125673,38 @@
     "homeGoals": 5,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62857"
+  },
+  {
+    "gameId": 62858,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Capital Flames 18AA",
+    "home": "Santa Clarita Flyers 18AA",
+    "awayGoals": 4,
+    "homeGoals": 6,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62858"
+  },
+  {
+    "gameId": 62859,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "San Jose Jr. Sharks 18AA",
+    "home": "California Wave 18AA",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62859"
+  },
+  {
+    "gameId": 62860,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Tri-Valley Bulls 18AA",
+    "home": "Orange County Hockey Club 18AA-1",
+    "awayGoals": 0,
+    "homeGoals": 7,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62860"
   }
 ]
