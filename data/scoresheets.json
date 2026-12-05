@@ -125640,5 +125640,27 @@
     "homeGoals": 0,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62854"
+  },
+  {
+    "gameId": 62855,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Tri-Valley Bulls 16AA",
+    "home": "Junior Reign 16AA-2",
+    "awayGoals": 2,
+    "homeGoals": 7,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62855"
+  },
+  {
+    "gameId": 62856,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Santa Clara Blackhawks 16AA",
+    "home": "Orange County OC Hockey 16AA-2",
+    "awayGoals": 0,
+    "homeGoals": 12,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62856"
   }
 ]
