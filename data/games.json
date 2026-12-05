@@ -12,7 +12,11 @@
     "gameNum": null,
     "isScrimmage": false,
     "source": null,
-    "result": null,
+    "result": {
+      "outcome": "Loss",
+      "for": 4,
+      "against": 5
+    },
     "confidence": "high",
     "flags": [],
     "uploadDate": "2026-12-05"
