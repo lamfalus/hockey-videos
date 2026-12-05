@@ -125574,5 +125574,27 @@
     "homeGoals": 2,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65245"
+  },
+  {
+    "gameId": 62849,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Tri-Valley Bulls 2 14AA-2",
+    "home": "San Diego Jr. Gulls 14AA 14AA",
+    "awayGoals": 2,
+    "homeGoals": 6,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62849"
+  },
+  {
+    "gameId": 62850,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Tri-Valley Bulls 1 14AA-1",
+    "home": "Empire Hockey Club 14AA",
+    "awayGoals": 7,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62850"
   }
 ]
