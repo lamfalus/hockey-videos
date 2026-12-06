@@ -126170,6 +126170,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57458"
   },
   {
+    "gameId": 57574,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Vacaville Jets 10B",
+    "home": "Fresno Jr. Monsters Girls 10B",
+    "awayGoals": 8,
+    "homeGoals": 1,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57574"
+  },
+  {
     "gameId": 62885,
     "season": 33,
     "date": "2026-12-06",
@@ -126201,5 +126212,16 @@
     "homeGoals": 2,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62887"
+  },
+  {
+    "gameId": 64993,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AAA",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64993"
   }
 ]
