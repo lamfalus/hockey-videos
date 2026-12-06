@@ -126181,6 +126181,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57574"
   },
   {
+    "gameId": 60166,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Tri-Valley Lady Blue Devils 10BB",
+    "home": "Santa Clara Blackhawks 10BB",
+    "awayGoals": 3,
+    "homeGoals": 3,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60166"
+  },
+  {
     "gameId": 62885,
     "season": 33,
     "date": "2026-12-06",
@@ -126212,6 +126223,17 @@
     "homeGoals": 2,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62887"
+  },
+  {
+    "gameId": 62888,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Orange County Hockey Club 18AA-1",
+    "home": "Capital Flames 18AA",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62888"
   },
   {
     "gameId": 64993,
