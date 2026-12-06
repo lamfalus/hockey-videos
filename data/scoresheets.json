@@ -126049,6 +126049,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62878"
   },
   {
+    "gameId": 62879,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Orange County Hockey Club 18AA-1",
+    "home": "Golden State Elite 18AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62879"
+  },
+  {
     "gameId": 64992,
     "season": 33,
     "date": "2026-12-05",
