@@ -125763,6 +125763,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57392"
   },
   {
+    "gameId": 57393,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Santa Rosa Flyers 14A",
+    "home": "Tri-Valley Blue Devils 14A",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57393"
+  },
+  {
     "gameId": 57640,
     "season": 33,
     "date": "2026-12-05",
