@@ -126060,6 +126060,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62879"
   },
   {
+    "gameId": 62880,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Oakland Bears 18AA",
+    "home": "California Wave 18AA",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62880"
+  },
+  {
     "gameId": 64992,
     "season": 33,
     "date": "2026-12-05",
