@@ -125928,6 +125928,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62872"
   },
   {
+    "gameId": 62873,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "California Heat 14AA",
+    "home": "Tri-Valley Bulls 2 14AA-2",
+    "awayGoals": 1,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62873"
+  },
+  {
+    "gameId": 62874,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Empire Hockey Club 14AA",
+    "home": "San Jose Jr. Sharks 14AA",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62874"
+  },
+  {
     "gameId": 64992,
     "season": 33,
     "date": "2026-12-05",
