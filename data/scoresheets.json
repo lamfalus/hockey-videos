@@ -126170,6 +126170,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56530"
   },
   {
+    "gameId": 56925,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Jose Jr. Sharks 16A-1",
+    "home": "Reno Ice 16A",
+    "awayGoals": 7,
+    "homeGoals": 2,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56925"
+  },
+  {
     "gameId": 57458,
     "season": 33,
     "date": "2026-12-06",
@@ -126192,6 +126203,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57574"
   },
   {
+    "gameId": 57577,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Tri-Valley Blue Devils 12A",
+    "home": "Fresno Jr. Monsters 12A",
+    "awayGoals": 11,
+    "homeGoals": 4,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57577"
+  },
+  {
     "gameId": 58359,
     "season": 33,
     "date": "2026-12-06",
@@ -126201,6 +126223,17 @@
     "homeGoals": 3,
     "level": "10U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58359"
+  },
+  {
+    "gameId": 58921,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Vacaville Jets 10BB",
+    "home": "Stockton Colts 10BB",
+    "awayGoals": 13,
+    "homeGoals": 5,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58921"
   },
   {
     "gameId": 60166,
@@ -126267,6 +126300,17 @@
     "homeGoals": 3,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62889"
+  },
+  {
+    "gameId": 62890,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Empire Hockey Club 14AA",
+    "home": "Golden State Elite 14AA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62890"
   },
   {
     "gameId": 64993,
