@@ -125796,6 +125796,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57393"
   },
   {
+    "gameId": 57573,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Santa Rosa Flyers 10BB",
+    "home": "Fresno Jr. Monsters 10BB",
+    "awayGoals": 5,
+    "homeGoals": 4,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57573"
+  },
+  {
     "gameId": 57640,
     "season": 33,
     "date": "2026-12-05",
@@ -126025,6 +126036,17 @@
     "homeGoals": 0,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62877"
+  },
+  {
+    "gameId": 62878,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Capital Flames 18AA",
+    "home": "Rose City Pats 18AA",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62878"
   },
   {
     "gameId": 64992,
