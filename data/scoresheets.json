@@ -125796,6 +125796,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57642"
   },
   {
+    "gameId": 58333,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Mateo Black Stars 14BB",
+    "home": "Lake Tahoe Grizzlies 14BB",
+    "awayGoals": 5,
+    "homeGoals": 6,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58333"
+  },
+  {
     "gameId": 62861,
     "season": 33,
     "date": "2026-12-05",
@@ -125948,6 +125959,17 @@
     "homeGoals": 1,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62874"
+  },
+  {
+    "gameId": 62875,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Diego Jr. Gulls 14AA 14AA",
+    "home": "Golden State Elite 14AA",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62875"
   },
   {
     "gameId": 64992,
