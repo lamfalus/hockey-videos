@@ -126346,6 +126346,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60921"
   },
   {
+    "gameId": 62470,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Santa Clara Blackhawks 08-1",
+    "home": "Fresno Jr. Monsters 08-1",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "Mite B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62470"
+  },
+  {
     "gameId": 62885,
     "season": 33,
     "date": "2026-12-06",
