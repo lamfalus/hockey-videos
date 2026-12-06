@@ -125741,6 +125741,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56659"
   },
   {
+    "gameId": 57392,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Capital Thunder 10B",
+    "home": "Tri-Valley Blue Devils 10B",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "10U B East",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57392"
+  },
+  {
     "gameId": 57640,
     "season": 33,
     "date": "2026-12-05",
@@ -125882,6 +125893,17 @@
     "homeGoals": 0,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62871"
+  },
+  {
+    "gameId": 64992,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AAA",
+    "awayGoals": 0,
+    "homeGoals": 2,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64992"
   },
   {
     "gameId": 65046,
