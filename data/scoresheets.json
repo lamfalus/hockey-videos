@@ -125730,6 +125730,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56658"
   },
   {
+    "gameId": 56659,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Santa Rosa Flyers 10B",
+    "home": "San Mateo Black Stars 10B-2",
+    "awayGoals": 12,
+    "homeGoals": 0,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56659"
+  },
+  {
     "gameId": 57640,
     "season": 33,
     "date": "2026-12-05",
@@ -125739,6 +125750,17 @@
     "homeGoals": 9,
     "level": "10U B West",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57640"
+  },
+  {
+    "gameId": 57641,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Stockton Colts 10BB",
+    "home": "Oakland Bears 10BB",
+    "awayGoals": 0,
+    "homeGoals": 12,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57641"
   },
   {
     "gameId": 62861,
@@ -125827,6 +125849,17 @@
     "homeGoals": 1,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62868"
+  },
+  {
+    "gameId": 62869,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Tri-Valley Bulls 18AA",
+    "home": "California Wave 18AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62869"
   },
   {
     "gameId": 65046,
