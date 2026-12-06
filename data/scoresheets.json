@@ -125862,6 +125862,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62869"
   },
   {
+    "gameId": 62870,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Santa Clara Blackhawks 16AA",
+    "home": "Los Angeles Jr. Kings 16AA",
+    "awayGoals": 2,
+    "homeGoals": 8,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62870"
+  },
+  {
+    "gameId": 62871,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Golden State Elite 16AA",
+    "home": "Junior Reign 16AA-2",
+    "awayGoals": 1,
+    "homeGoals": 0,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62871"
+  },
+  {
     "gameId": 65046,
     "season": 33,
     "date": "2026-12-05",
