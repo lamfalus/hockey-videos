@@ -126159,6 +126159,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65046"
   },
   {
+    "gameId": 56530,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Vacaville Jets 12B",
+    "home": "Capital Thunder 12B",
+    "awayGoals": 1,
+    "homeGoals": 7,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56530"
+  },
+  {
     "gameId": 57458,
     "season": 33,
     "date": "2026-12-06",
@@ -126179,6 +126190,17 @@
     "homeGoals": 1,
     "level": "10U B West",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57574"
+  },
+  {
+    "gameId": 58359,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Francisco Sabercats 10BB",
+    "home": "Lake Tahoe Grizzlies 10BB",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58359"
   },
   {
     "gameId": 60166,
@@ -126234,6 +126256,17 @@
     "homeGoals": 4,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62888"
+  },
+  {
+    "gameId": 62889,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "California Wave 18AA",
+    "home": "Golden State Elite 18AA",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62889"
   },
   {
     "gameId": 64993,
