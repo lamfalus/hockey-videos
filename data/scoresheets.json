@@ -125851,6 +125851,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58333"
   },
   {
+    "gameId": 61259,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Los Angeles Jr. Kings 10B",
+    "home": "San Diego Jr. Gulls 10B",
+    "awayGoals": 7,
+    "homeGoals": 0,
+    "level": "10U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61259"
+  },
+  {
+    "gameId": 61260,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Bakersfield Jr. Condors 12B",
+    "home": "Ventura Mariners 12B",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61260"
+  },
+  {
     "gameId": 62861,
     "season": 33,
     "date": "2026-12-05",
