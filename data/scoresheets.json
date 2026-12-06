@@ -126157,5 +126157,27 @@
     "homeGoals": 0,
     "level": "Girls 12AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65046"
+  },
+  {
+    "gameId": 62885,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Diego Jr. Gulls 14AA 14AA",
+    "home": "San Jose Jr. Sharks 14AA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62885"
+  },
+  {
+    "gameId": 62886,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "California Heat 14AA",
+    "home": "Tri-Valley Bulls 1 14AA-1",
+    "awayGoals": 2,
+    "homeGoals": 11,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62886"
   }
 ]
