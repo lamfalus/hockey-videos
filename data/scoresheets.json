@@ -126104,6 +126104,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62883"
   },
   {
+    "gameId": 62884,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Junior Reign 16AA-2",
+    "home": "Santa Clara Blackhawks 16AA",
+    "awayGoals": 3,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62884"
+  },
+  {
     "gameId": 64992,
     "season": 33,
     "date": "2026-12-05",
