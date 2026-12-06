@@ -126203,6 +126203,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56925"
   },
   {
+    "gameId": 57456,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Mateo Black Stars 10A",
+    "home": "Tri-Valley Blue Devils 10A-2",
+    "awayGoals": 0,
+    "homeGoals": 7,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57456"
+  },
+  {
     "gameId": 57458,
     "season": 33,
     "date": "2026-12-06",
