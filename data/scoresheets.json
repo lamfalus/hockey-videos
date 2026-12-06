@@ -126533,6 +126533,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62896"
   },
   {
+    "gameId": 62897,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Rose City Pats 18AA",
+    "home": "Tri-Valley Bulls 18AA",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62897"
+  },
+  {
     "gameId": 64993,
     "season": 33,
     "date": "2026-12-06",
