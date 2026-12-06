@@ -125719,6 +125719,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65220"
   },
   {
+    "gameId": 56628,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Francisco Sabercats 12BB",
+    "home": "San Mateo Black Stars 12BB",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56628"
+  },
+  {
     "gameId": 56658,
     "season": 33,
     "date": "2026-12-05",
@@ -125750,6 +125761,17 @@
     "homeGoals": 7,
     "level": "10U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56922"
+  },
+  {
+    "gameId": 56923,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Jose Jr. Sharks 16A-1",
+    "home": "Reno Ice 16A",
+    "awayGoals": 9,
+    "homeGoals": 1,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56923"
   },
   {
     "gameId": 57392,
@@ -125981,6 +126003,28 @@
     "homeGoals": 1,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62875"
+  },
+  {
+    "gameId": 62876,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "SDIA Oilers 14AA",
+    "home": "Tri-Valley Bulls 1 14AA-1",
+    "awayGoals": 0,
+    "homeGoals": 11,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62876"
+  },
+  {
+    "gameId": 62877,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Orange County OC Hockey 16AA-2",
+    "home": "Tri-Valley Bulls 16AA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62877"
   },
   {
     "gameId": 64992,
