@@ -126159,6 +126159,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65046"
   },
   {
+    "gameId": 56389,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Santa Clara Blackhawks 12A",
+    "home": "Santa Rosa Flyers 12A",
+    "awayGoals": 13,
+    "homeGoals": 1,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56389"
+  },
+  {
     "gameId": 56530,
     "season": 33,
     "date": "2026-12-06",
@@ -126333,6 +126344,17 @@
     "homeGoals": 6,
     "level": "14U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59707"
+  },
+  {
+    "gameId": 60160,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Jose Jr. Sharks 10BB-1",
+    "home": "San Jose Jr. Sharks 10BB-2",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60160"
   },
   {
     "gameId": 60163,
