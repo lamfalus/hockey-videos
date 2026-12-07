@@ -126357,6 +126357,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60160"
   },
   {
+    "gameId": 60161,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "San Jose Jr. Sharks 12AA-3",
+    "home": "San Jose Jr. Sharks 12AA-2",
+    "awayGoals": 6,
+    "homeGoals": 6,
+    "level": "12U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60161"
+  },
+  {
     "gameId": 60163,
     "season": 33,
     "date": "2026-12-06",
@@ -126366,6 +126377,17 @@
     "homeGoals": 3,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60163"
+  },
+  {
+    "gameId": 60164,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Vacaville Jets 14A",
+    "home": "San Jose Jr. Sharks 14A-2",
+    "awayGoals": 4,
+    "homeGoals": 6,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60164"
   },
   {
     "gameId": 60166,
@@ -126586,6 +126608,17 @@
     "homeGoals": 4,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62898"
+  },
+  {
+    "gameId": 62899,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Golden State Elite 18AA",
+    "home": "Santa Clarita Flyers 18AA",
+    "awayGoals": 4,
+    "homeGoals": 4,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62899"
   },
   {
     "gameId": 64993,
