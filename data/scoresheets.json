@@ -127785,5 +127785,16 @@
     "homeGoals": 5,
     "level": "12U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65331"
+  },
+  {
+    "gameId": 59741,
+    "season": 33,
+    "date": "2026-12-07",
+    "away": "Valley Christian Warriors",
+    "home": "Pioneer Mustangs HS VS",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "Varsity South",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59741"
   }
 ]
