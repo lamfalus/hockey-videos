@@ -100925,6 +100925,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59971"
   },
   {
+    "gameId": 59995,
+    "season": 33,
+    "date": "2026-09-13",
+    "away": "Los Angeles Jr. Kings 12AAA",
+    "home": "Home",
+    "awayGoals": 1,
+    "homeGoals": 7,
+    "level": "12U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59995"
+  },
+  {
     "gameId": 60010,
     "season": 33,
     "date": "2026-09-13",
