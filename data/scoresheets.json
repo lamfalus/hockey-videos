@@ -128601,6 +128601,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56660"
   },
   {
+    "gameId": 56661,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Capital Thunder 10B",
+    "home": "San Mateo Black Stars 10B-1",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "10U B East",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56661"
+  },
+  {
     "gameId": 58286,
     "season": 33,
     "date": "2026-12-12",
@@ -128621,6 +128632,17 @@
     "homeGoals": 5,
     "level": "12U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61007"
+  },
+  {
+    "gameId": 62272,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Golden State Elite 18AA",
+    "home": "Oakland Bears 18AA",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62272"
   },
   {
     "gameId": 63438,
