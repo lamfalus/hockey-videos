@@ -128590,6 +128590,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65349"
   },
   {
+    "gameId": 56660,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "San Jose Jr. Sharks 10A-2",
+    "home": "San Mateo Black Stars 10A",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56660"
+  },
+  {
     "gameId": 58286,
     "season": 33,
     "date": "2026-12-12",
