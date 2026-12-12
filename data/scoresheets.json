@@ -128590,6 +128590,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65349"
   },
   {
+    "gameId": 58286,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Oakland Bears 14BB",
+    "home": "Lake Tahoe Grizzlies 14BB",
+    "awayGoals": 3,
+    "homeGoals": 3,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58286"
+  },
+  {
     "gameId": 63438,
     "season": 33,
     "date": "2026-12-12",
