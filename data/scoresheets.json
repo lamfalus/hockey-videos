@@ -107591,6 +107591,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59566"
   },
   {
+    "gameId": 62766,
+    "season": 33,
+    "date": "2026-10-06",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62766"
+  },
+  {
     "gameId": 58803,
     "season": 33,
     "date": "2026-10-09",
@@ -123431,6 +123442,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65042"
   },
   {
+    "gameId": 65305,
+    "season": 33,
+    "date": "2026-11-21",
+    "away": "Away",
+    "home": "Orange County Hockey Club 18AA-1",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65305"
+  },
+  {
+    "gameId": 65306,
+    "season": 33,
+    "date": "2026-11-21",
+    "away": "Orange County Hockey Club 18AA-1",
+    "home": "Home",
+    "awayGoals": 6,
+    "homeGoals": 4,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65306"
+  },
+  {
     "gameId": 56385,
     "season": 33,
     "date": "2026-11-22",
@@ -124859,6 +124892,17 @@
     "homeGoals": 3,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65178"
+  },
+  {
+    "gameId": 65307,
+    "season": 33,
+    "date": "2026-11-22",
+    "away": "Away",
+    "home": "Orange County Hockey Club 18AA-1",
+    "awayGoals": 3,
+    "homeGoals": 6,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65307"
   },
   {
     "gameId": 58847,
@@ -128511,6 +128555,17 @@
     "homeGoals": 5,
     "level": "High School 1A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63164"
+  },
+  {
+    "gameId": 64774,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "Delta Knights",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "Girls 12AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64774"
   },
   {
     "gameId": 65348,
