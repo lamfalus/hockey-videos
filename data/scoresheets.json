@@ -128612,6 +128612,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58286"
   },
   {
+    "gameId": 61007,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Reno Ice 12AA",
+    "home": "San Jose Jr. Sharks 12AA-1",
+    "awayGoals": 1,
+    "homeGoals": 5,
+    "level": "12U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61007"
+  },
+  {
     "gameId": 63438,
     "season": 33,
     "date": "2026-12-12",
