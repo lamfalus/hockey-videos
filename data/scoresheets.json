@@ -129019,6 +129019,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56780"
   },
   {
+    "gameId": 56781,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Clara Blackhawks 12BB",
+    "home": "San Francisco Sabercats 12BB",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56781"
+  },
+  {
     "gameId": 56927,
     "season": 33,
     "date": "2026-12-13",
@@ -129052,6 +129063,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57580"
   },
   {
+    "gameId": 57648,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Rosa Flyers 12B",
+    "home": "Oakland Bears 12B",
+    "awayGoals": 2,
+    "homeGoals": 17,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57648"
+  },
+  {
+    "gameId": 58252,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Anaheim Jr. Ducks 15AAA",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58252"
+  },
+  {
     "gameId": 58360,
     "season": 33,
     "date": "2026-12-13",
@@ -129061,6 +129094,17 @@
     "homeGoals": 7,
     "level": "14U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58360"
+  },
+  {
+    "gameId": 59480,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Jose Jr. Sharks 10BB-1",
+    "home": "Vacaville Jets 10BB",
+    "awayGoals": 5,
+    "homeGoals": 5,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59480"
   },
   {
     "gameId": 60172,
@@ -129105,6 +129149,17 @@
     "homeGoals": 7,
     "level": "16U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60181"
+  },
+  {
+    "gameId": 60925,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Tri-Valley Blue Devils 12AA-1",
+    "home": "Cupertino Cougars 12AA",
+    "awayGoals": 11,
+    "homeGoals": 0,
+    "level": "12U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60925"
   },
   {
     "gameId": 61775,
