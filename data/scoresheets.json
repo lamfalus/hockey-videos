@@ -129074,6 +129074,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57648"
   },
   {
+    "gameId": 57649,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Stockton Colts 12BB",
+    "home": "Oakland Bears 12BB",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57649"
+  },
+  {
     "gameId": 58252,
     "season": 33,
     "date": "2026-12-13",
@@ -129105,6 +129116,17 @@
     "homeGoals": 5,
     "level": "10U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59480"
+  },
+  {
+    "gameId": 59481,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Francisco Sabercats 12B",
+    "home": "Vacaville Jets 12B",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59481"
   },
   {
     "gameId": 60172,
@@ -129173,6 +129195,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60925"
   },
   {
+    "gameId": 60926,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Clara Blackhawks 12A",
+    "home": "Cupertino Cougars 12A",
+    "awayGoals": 7,
+    "homeGoals": 2,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60926"
+  },
+  {
     "gameId": 61775,
     "season": 33,
     "date": "2026-12-13",
@@ -129182,6 +129215,17 @@
     "homeGoals": 0,
     "level": "13U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61775"
+  },
+  {
+    "gameId": 62285,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Jose Jr. Sharks 14AA",
+    "home": "Santa Clara Blackhawks 14AA",
+    "awayGoals": 8,
+    "homeGoals": 3,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62285"
   },
   {
     "gameId": 63471,
