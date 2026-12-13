@@ -128612,6 +128612,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56661"
   },
   {
+    "gameId": 56926,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Tri-Valley Blue Devils 14A",
+    "home": "Reno Ice 14A",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56926"
+  },
+  {
     "gameId": 57394,
     "season": 33,
     "date": "2026-12-12",
