@@ -129096,6 +129096,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60180"
   },
   {
+    "gameId": 60181,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Vacaville Jets 16A",
+    "home": "Santa Clara Blackhawks 16A",
+    "awayGoals": 3,
+    "homeGoals": 7,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60181"
+  },
+  {
     "gameId": 61775,
     "season": 33,
     "date": "2026-12-13",
@@ -129105,6 +129116,17 @@
     "homeGoals": 0,
     "level": "13U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61775"
+  },
+  {
+    "gameId": 63471,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Central Cathedral Jets",
+    "home": "St John Bosco",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63471"
   },
   {
     "gameId": 65247,
