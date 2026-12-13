@@ -128733,6 +128733,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61774"
   },
   {
+    "gameId": 62064,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Los Angeles Lions 16AAA",
+    "home": "Fairmont Girls HS",
+    "awayGoals": 0,
+    "homeGoals": 9,
+    "level": "High School Girls Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62064"
+  },
+  {
     "gameId": 62272,
     "season": 33,
     "date": "2026-12-12",
