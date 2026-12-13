@@ -128997,6 +128997,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65351"
   },
   {
+    "gameId": 56531,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Jose Jr. Sharks 14A-2",
+    "home": "Capital Thunder 14A",
+    "awayGoals": 7,
+    "homeGoals": 6,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56531"
+  },
+  {
     "gameId": 56780,
     "season": 33,
     "date": "2026-12-13",
@@ -129017,6 +129028,17 @@
     "homeGoals": 6,
     "level": "10U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56927"
+  },
+  {
+    "gameId": 56928,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Tri-Valley Blue Devils 14A",
+    "home": "Reno Ice 14A",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56928"
   },
   {
     "gameId": 58360,
