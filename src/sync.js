@@ -31,7 +31,19 @@ const raw = await fetchAllUploads(auth, {
 process.stdout.write("\n");
 await writeJson("videos.raw.json", raw);
 
-const parsed = raw.map(parseVideo);
+// A live stream isn't the game video of record — the trimmed upload is. Many
+// older games were only ever streamed, so those stay; from this date on a
+// stream is kept off the site (and so out of Telegram) and sent to review.
+const LIVE_STREAM_CUTOFF = "2026-12-01";
+
+const parsed = raw.map((v) => {
+  const r = parseVideo(v);
+  if (v.isLiveStream && r.isGame && (v.uploadDate ?? "") >= LIVE_STREAM_CUTOFF) {
+    r.isGame = false;
+    r.flags.push("live-stream");
+  }
+  return r;
+});
 const games = parsed.filter((r) => r.isGame && r.confidence !== "low");
 const review = parsed.filter((r) => !r.isGame || r.confidence === "low");
 

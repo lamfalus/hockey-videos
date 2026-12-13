@@ -92,5 +92,18 @@ export async function fetchAllUploads(auth, { onProgress } = {}) {
     if (onProgress) onProgress(videos.length);
   } while (pageToken);
 
+  // playlistItems can't tell an upload from a live broadcast. videos.list can:
+  // anything that was (or is) a live stream keeps a liveStreamingDetails block
+  // even after it ends; regular uploads never have one.
+  const live = new Set();
+  for (let i = 0; i < videos.length; i += 50) {
+    const ids = videos.slice(i, i + 50).map((v) => v.videoId).filter(Boolean);
+    const res = await youtube.videos.list({ part: ["liveStreamingDetails"], id: ids, maxResults: 50 });
+    for (const item of res.data.items ?? []) {
+      if (item.liveStreamingDetails) live.add(item.id);
+    }
+  }
+  for (const v of videos) v.isLiveStream = live.has(v.videoId);
+
   return videos;
 }
