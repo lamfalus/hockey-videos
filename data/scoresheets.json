@@ -129041,6 +129041,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56928"
   },
   {
+    "gameId": 57580,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Mateo Black Stars 14BB",
+    "home": "Fresno Jr. Monsters 14BB",
+    "awayGoals": 6,
+    "homeGoals": 4,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57580"
+  },
+  {
     "gameId": 58360,
     "season": 33,
     "date": "2026-12-13",
@@ -129063,6 +129074,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60172"
   },
   {
+    "gameId": 60173,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Oakland Bears 10B",
+    "home": "San Jose Jr. Sharks Girls 10B",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60173"
+  },
+  {
     "gameId": 60180,
     "season": 33,
     "date": "2026-12-13",
@@ -129083,5 +129105,16 @@
     "homeGoals": 0,
     "level": "13U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61775"
+  },
+  {
+    "gameId": 65247,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "California Bears 14AA",
+    "home": "Anaheim Jr. Ducks 14AAA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "14U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65247"
   }
 ]
