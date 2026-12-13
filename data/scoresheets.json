@@ -128997,6 +128997,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65351"
   },
   {
+    "gameId": 56780,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Clara Blackhawks 10BB",
+    "home": "San Francisco Sabercats 10BB",
+    "awayGoals": 7,
+    "homeGoals": 1,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56780"
+  },
+  {
     "gameId": 56927,
     "season": 33,
     "date": "2026-12-13",
@@ -129008,6 +129019,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56927"
   },
   {
+    "gameId": 58360,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Oakland Bears 14BB",
+    "home": "Lake Tahoe Grizzlies 14BB",
+    "awayGoals": 3,
+    "homeGoals": 7,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58360"
+  },
+  {
     "gameId": 60172,
     "season": 33,
     "date": "2026-12-13",
@@ -129017,6 +129039,17 @@
     "homeGoals": 19,
     "level": "10U B East",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60172"
+  },
+  {
+    "gameId": 60180,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Francisco Sabercats 10B",
+    "home": "Santa Clara Blackhawks 10B",
+    "awayGoals": 1,
+    "homeGoals": 5,
+    "level": "10U B East",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60180"
   },
   {
     "gameId": 61775,
