@@ -1,5 +1,47 @@
 [
   {
+    "videoId": "PAg9O5o7mTk",
+    "title": "Girls 12AAA Jr. Sharks vs. Tri-Valley Blue Devils 12BB",
+    "url": "https://youtu.be/PAg9O5o7mTk",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "Tri-Valley Blue Devils 12BB",
+    "date": "2026-12-13",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-13"
+  },
+  {
+    "videoId": "ufGJ0L2UnEw",
+    "title": "Girls 12AAA Jr. Sharks vs TV Blue Devils 12BB",
+    "url": "https://youtu.be/ufGJ0L2UnEw",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "TV Blue Devils 12BB",
+    "date": "2026-12-12",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-12"
+  },
+  {
     "videoId": "X5vDBL7t938",
     "title": "Kennedy Softball @ Columbia 2026-09-08",
     "url": "https://youtu.be/X5vDBL7t938",

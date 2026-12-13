@@ -1,45 +1,5 @@
 [
   {
-    "videoId": "PAg9O5o7mTk",
-    "title": "Girls 12AAA Jr. Sharks vs. Tri-Valley Blue Devils 12BB",
-    "url": "https://youtu.be/PAg9O5o7mTk",
-    "isGame": true,
-    "teamA": "Girls 12AAA Jr. Sharks",
-    "teamB": "Tri-Valley Blue Devils 12BB",
-    "date": "2026-12-13",
-    "dateSource": "upload",
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-missing"
-    ],
-    "uploadDate": "2026-12-13"
-  },
-  {
-    "videoId": "ufGJ0L2UnEw",
-    "title": "Girls 12AAA Jr. Sharks vs TV Blue Devils 12BB",
-    "url": "https://youtu.be/ufGJ0L2UnEw",
-    "isGame": true,
-    "teamA": "Girls 12AAA Jr. Sharks",
-    "teamB": "TV Blue Devils 12BB",
-    "date": "2026-12-12",
-    "dateSource": "upload",
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-missing"
-    ],
-    "uploadDate": "2026-12-12"
-  },
-  {
     "videoId": "kZBzCAS_4ns",
     "title": "Jr. Sharks Girls 12AAA vs Oakland Bears 12BB, 2026-12-06",
     "url": "https://youtu.be/kZBzCAS_4ns",
