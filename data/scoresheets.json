@@ -128667,6 +128667,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61008"
   },
   {
+    "gameId": 61009,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Fresno Jr. Monsters 10BB",
+    "home": "San Jose Jr. Sharks 10BB-1",
+    "awayGoals": 1,
+    "homeGoals": 7,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61009"
+  },
+  {
     "gameId": 62272,
     "season": 33,
     "date": "2026-12-12",
@@ -128698,5 +128709,16 @@
     "homeGoals": 1,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65272"
+  },
+  {
+    "gameId": 65273,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "San Diego Angels 16AA",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65273"
   }
 ]
