@@ -97,8 +97,31 @@ async function sendMessage(token, chatId, text) {
     body: JSON.stringify({ chat_id: chatId, text, parse_mode: "HTML", disable_web_page_preview: false }),
   });
   const json = await res.json().catch(() => ({}));
-  if (!json.ok) throw new Error(`Telegram ${json.error_code || res.status}: ${json.description || ""}`);
+  if (!json.ok) {
+    const err = new Error(`Telegram ${json.error_code || res.status}: ${json.description || ""}`);
+    // 429 / 5xx are worth another try; a 400 (bad chat, bad HTML) won't fix itself.
+    const code = json.error_code || res.status;
+    err.retryable = code === 429 || code >= 500;
+    err.retryAfter = json.parameters?.retry_after;
+    throw err;
+  }
   return json;
+}
+
+// The Pi's connection drops for a few seconds now and then, so retry a failed
+// send a few times within this run instead of waiting for the next refresh.
+async function sendWithRetry(token, chatId, text, attempts = 4) {
+  for (let i = 1; ; i++) {
+    try {
+      return await sendMessage(token, chatId, text);
+    } catch (e) {
+      const retryable = e.retryable ?? true; // no HTTP answer at all = network error
+      if (!retryable || i >= attempts) throw e;
+      const wait = e.retryAfter ? e.retryAfter * 1000 : 5000 * i;
+      console.error(`  send failed (${e.message}); retry ${i}/${attempts - 1} in ${wait / 1000}s`);
+      await sleep(wait);
+    }
+  }
 }
 
 async function main() {
@@ -131,7 +154,7 @@ async function main() {
     let posted = 0;
     for (const g of fresh) {
       try {
-        await sendMessage(cfg.token, ch.chatId, messageFor(g));
+        await sendWithRetry(cfg.token, ch.chatId, messageFor(g));
         seen.add(g.videoId);
         posted++;
         await sleep(1500);
