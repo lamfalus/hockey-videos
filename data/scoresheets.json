@@ -108713,6 +108713,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62761"
   },
   {
+    "gameId": 62767,
+    "season": 33,
+    "date": "2026-10-10",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 4,
+    "homeGoals": 7,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62767"
+  },
+  {
     "gameId": 62792,
     "season": 33,
     "date": "2026-10-10",
@@ -126115,6 +126126,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64515"
   },
   {
+    "gameId": 64817,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64817"
+  },
+  {
+    "gameId": 64818,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64818"
+  },
+  {
     "gameId": 65010,
     "season": 33,
     "date": "2026-12-04",
@@ -126841,6 +126874,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62952"
   },
   {
+    "gameId": 63571,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 8,
+    "homeGoals": 0,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63571"
+  },
+  {
     "gameId": 64516,
     "season": 33,
     "date": "2026-12-05",
@@ -126850,6 +126894,28 @@
     "homeGoals": 2,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64516"
+  },
+  {
+    "gameId": 64819,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 1,
+    "homeGoals": 0,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64819"
+  },
+  {
+    "gameId": 64820,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64820"
   },
   {
     "gameId": 64992,
@@ -127611,6 +127677,50 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61264"
   },
   {
+    "gameId": 61265,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Orange County Hockey Club 12BB-1",
+    "home": "Coachella Valley Jr. Firebirds 12BB",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61265"
+  },
+  {
+    "gameId": 61266,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Mammoth Stars 12B",
+    "home": "Coachella Valley Jr. Firebirds 12B",
+    "awayGoals": 8,
+    "homeGoals": 3,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61266"
+  },
+  {
+    "gameId": 61267,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Los Angeles Jr. Kings 10A",
+    "home": "Coachella Valley Jr. Firebirds 10A",
+    "awayGoals": 7,
+    "homeGoals": 0,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61267"
+  },
+  {
+    "gameId": 61268,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Aliso Viejo Avalanche 14BB",
+    "home": "Coachella Valley Jr. Firebirds 14B",
+    "awayGoals": 0,
+    "homeGoals": 2,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61268"
+  },
+  {
     "gameId": 61272,
     "season": 33,
     "date": "2026-12-06",
@@ -128326,6 +128436,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62953"
   },
   {
+    "gameId": 63572,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63572"
+  },
+  {
     "gameId": 64517,
     "season": 33,
     "date": "2026-12-06",
@@ -128502,6 +128623,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65368"
   },
   {
+    "gameId": 65370,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65370"
+  },
+  {
     "gameId": 59741,
     "season": 33,
     "date": "2026-12-07",
@@ -128546,6 +128678,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61949"
   },
   {
+    "gameId": 60856,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Fairmont Prep",
+    "home": "Desert Christian Academy",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60856"
+  },
+  {
     "gameId": 63164,
     "season": 33,
     "date": "2026-12-11",
@@ -128566,6 +128709,28 @@
     "homeGoals": 10,
     "level": "Girls 12AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64774"
+  },
+  {
+    "gameId": 65270,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "San Diego Angels 16AA",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65270"
+  },
+  {
+    "gameId": 65271,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "San Diego Angels 16AA",
+    "awayGoals": 0,
+    "homeGoals": 10,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65271"
   },
   {
     "gameId": 65348,
@@ -128777,6 +128942,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63438"
   },
   {
+    "gameId": 65084,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "California Wave 16AA",
+    "home": "Junior Reign 16AA-2",
+    "awayGoals": 6,
+    "homeGoals": 0,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65084"
+  },
+  {
     "gameId": 65272,
     "season": 33,
     "date": "2026-12-12",
@@ -128797,5 +128973,27 @@
     "homeGoals": 10,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65273"
+  },
+  {
+    "gameId": 65350,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "Tri-Valley Bulls 2 14AA-2",
+    "awayGoals": 4,
+    "homeGoals": 5,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65350"
+  },
+  {
+    "gameId": 65351,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "Tri-Valley Bulls 2 14AA-2",
+    "awayGoals": 6,
+    "homeGoals": 3,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65351"
   }
 ]
