@@ -129195,6 +129195,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60178"
   },
   {
+    "gameId": 60179,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Tri-Valley Blue Devils 16A",
+    "home": "San Jose Jr. Sharks 16A-1",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60179"
+  },
+  {
     "gameId": 60180,
     "season": 33,
     "date": "2026-12-13",
@@ -129237,6 +129248,17 @@
     "homeGoals": 2,
     "level": "12U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60926"
+  },
+  {
+    "gameId": 60927,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "San Jose Jr. Sharks 16A-2",
+    "home": "Cupertino Cougars 16A",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60927"
   },
   {
     "gameId": 61775,
