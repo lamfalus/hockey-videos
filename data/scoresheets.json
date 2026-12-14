@@ -129063,6 +129063,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57459"
   },
   {
+    "gameId": 57460,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Rosa Flyers 12A",
+    "home": "Tri-Valley Blue Devils 12A",
+    "awayGoals": 2,
+    "homeGoals": 6,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57460"
+  },
+  {
     "gameId": 57580,
     "season": 33,
     "date": "2026-12-13",
@@ -129303,6 +129314,17 @@
     "homeGoals": 3,
     "level": "High School 2A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63471"
+  },
+  {
+    "gameId": 65223,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Fairmont Girls HS",
+    "home": "Los Angeles Lions 16AAA",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65223"
   },
   {
     "gameId": 65247,
