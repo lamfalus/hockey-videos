@@ -129085,6 +129085,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57460"
   },
   {
+    "gameId": 57461,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Santa Clara Blackhawks 14BB",
+    "home": "Tri-Valley Blue Devils 14BB",
+    "awayGoals": 5,
+    "homeGoals": 9,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57461"
+  },
+  {
     "gameId": 57580,
     "season": 33,
     "date": "2026-12-13",
@@ -129303,6 +129314,17 @@
     "homeGoals": 0,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62273"
+  },
+  {
+    "gameId": 62277,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Tri-Valley Bulls 16AA",
+    "home": "San Jose Jr. Sharks 16AA",
+    "awayGoals": 0,
+    "homeGoals": 6,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62277"
   },
   {
     "gameId": 62285,
