@@ -129272,6 +129272,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61775"
   },
   {
+    "gameId": 62273,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Tri-Valley Bulls 18AA",
+    "home": "San Jose Jr. Sharks 18AA",
+    "awayGoals": 2,
+    "homeGoals": 0,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62273"
+  },
+  {
     "gameId": 62285,
     "season": 33,
     "date": "2026-12-13",
