@@ -128997,6 +128997,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65351"
   },
   {
+    "gameId": 56391,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Stockton Colts 10BB",
+    "home": "Santa Rosa Flyers 10BB",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56391"
+  },
+  {
     "gameId": 56531,
     "season": 33,
     "date": "2026-12-13",
