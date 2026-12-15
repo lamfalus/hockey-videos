@@ -130205,5 +130205,16 @@
     "homeGoals": 0,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65274"
+  },
+  {
+    "gameId": 59745,
+    "season": 33,
+    "date": "2026-12-14",
+    "away": "Leigh Longhorns HS VS",
+    "home": "Valley Christian Warriors",
+    "awayGoals": 4,
+    "homeGoals": 4,
+    "level": "Varsity South",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59745"
   }
 ]
