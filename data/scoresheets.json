@@ -105710,6 +105710,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62759"
   },
   {
+    "gameId": 63529,
+    "season": 33,
+    "date": "2026-10-02",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 7,
+    "homeGoals": 0,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63529"
+  },
+  {
+    "gameId": 63530,
+    "season": 33,
+    "date": "2026-10-02",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 2,
+    "homeGoals": 5,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63530"
+  },
+  {
     "gameId": 56425,
     "season": 33,
     "date": "2026-10-03",
@@ -106258,6 +106280,28 @@
     "homeGoals": 9,
     "level": "18U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62757"
+  },
+  {
+    "gameId": 63531,
+    "season": 33,
+    "date": "2026-10-03",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63531"
+  },
+  {
+    "gameId": 63532,
+    "season": 33,
+    "date": "2026-10-03",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 0,
+    "homeGoals": 7,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63532"
   },
   {
     "gameId": 56371,
@@ -107589,6 +107633,17 @@
     "homeGoals": 5,
     "level": "12U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62171"
+  },
+  {
+    "gameId": 63533,
+    "season": 33,
+    "date": "2026-10-04",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63533"
   },
   {
     "gameId": 59566,
@@ -125884,6 +125939,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59704"
   },
   {
+    "gameId": 63112,
+    "season": 33,
+    "date": "2026-12-03",
+    "away": "California Bears 16AA",
+    "home": "Home",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63112"
+  },
+  {
     "gameId": 64490,
     "season": 33,
     "date": "2026-12-03",
@@ -126181,6 +126247,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62951"
   },
   {
+    "gameId": 63462,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 19AAA",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63462"
+  },
+  {
     "gameId": 64491,
     "season": 33,
     "date": "2026-12-04",
@@ -126443,6 +126520,28 @@
     "homeGoals": 4,
     "level": "Girls 14AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65334"
+  },
+  {
+    "gameId": 65477,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 6,
+    "homeGoals": 3,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65477"
+  },
+  {
+    "gameId": 65478,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 3,
+    "homeGoals": 0,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65478"
   },
   {
     "gameId": 56628,
@@ -126984,6 +127083,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62952"
   },
   {
+    "gameId": 63464,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 19AAA",
+    "awayGoals": 1,
+    "homeGoals": 5,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63464"
+  },
+  {
+    "gameId": 63465,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "San Jose Jr. Sharks Girls 19AAA",
+    "home": "Home",
+    "awayGoals": 0,
+    "homeGoals": 7,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63465"
+  },
+  {
     "gameId": 63571,
     "season": 33,
     "date": "2026-12-05",
@@ -127268,6 +127389,17 @@
     "homeGoals": 4,
     "level": "12U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65369"
+  },
+  {
+    "gameId": 65479,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65479"
   },
   {
     "gameId": 56389,
@@ -128786,6 +128918,17 @@
     "homeGoals": 0,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65370"
+  },
+  {
+    "gameId": 65480,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Away",
+    "home": "Fairmont Prep",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65480"
   },
   {
     "gameId": 59741,
