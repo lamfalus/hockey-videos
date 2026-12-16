@@ -1,5 +1,148 @@
 [
   {
+    "videoId": "1aysPqDJ3mo",
+    "title": "Cougars 12-1 @ Tri Valley Blue Devils 12-2 – Dec 20",
+    "url": "https://youtu.be/1aysPqDJ3mo",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "FVF-5Xz5gYg",
+    "title": "Girls 12AAA Jr. Sharks vs Santa Clara Blackhawks – Dec 20",
+    "url": "https://youtu.be/FVF-5Xz5gYg",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "Santa Clara Blackhawks – Dec 20",
+    "date": "2026-12-16",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "z5Bub-ksWho",
+    "title": "Girls 12AAA Jr. Sharks @ Stockton Colts – Dec 19",
+    "url": "https://youtu.be/z5Bub-ksWho",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "YAnuq5ARqD8",
+    "title": "Jr. Sharks 14AAA vs Philadelphia Jr. Flyers – Dec 19",
+    "url": "https://youtu.be/YAnuq5ARqD8",
+    "isGame": false,
+    "teamA": "Jr. Sharks 14AAA",
+    "teamB": "Philadelphia Jr. Flyers – Dec 19",
+    "date": "2026-12-16",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "zLCNliRCvvs",
+    "title": "Jr. Sharks 14AAA @ Belle Tire – Dec 18",
+    "url": "https://youtu.be/zLCNliRCvvs",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "C4iWfEtBcYA",
+    "title": "Jr. Sharks 14AAA @ Sioux Falls Power Hockey – Dec 18",
+    "url": "https://youtu.be/C4iWfEtBcYA",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
+    "videoId": "VPdmazTm9gw",
+    "title": "Girls 12AAA Jr. Sharks vs G14UAA – Dec 17",
+    "url": "https://youtu.be/VPdmazTm9gw",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "G14UAA – Dec 17",
+    "date": "2026-12-16",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-16"
+  },
+  {
     "videoId": "uFQXRO7gfRs",
     "title": "Cougars 12-1 vs Tri Valley Blue Devils 12-1 – Dec 13",
     "url": "https://youtu.be/uFQXRO7gfRs",
@@ -662,26 +805,6 @@
     "uploadDate": "2023-12-02"
   },
   {
-    "videoId": "XaUPWzafob0",
-    "title": "Lemons Sonoma Dec. '23 - Saturday",
-    "url": "https://youtu.be/XaUPWzafob0",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2023-12-02"
-  },
-  {
     "videoId": "aGJZw6EcvHQ",
     "title": "Sharks Ice at San Jose Gray Rink 2023 10 29T102953",
     "url": "https://youtu.be/aGJZw6EcvHQ",
@@ -1102,46 +1225,6 @@
     "uploadDate": "2022-12-03"
   },
   {
-    "videoId": "Tc4Ba2aoJIk",
-    "title": "Great Forecheck",
-    "url": "https://youtu.be/Tc4Ba2aoJIk",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2022-11-11"
-  },
-  {
-    "videoId": "ic8gn4yQ8Pc",
-    "title": "Dylan Hit",
-    "url": "https://youtu.be/ic8gn4yQ8Pc",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2022-11-07"
-  },
-  {
     "videoId": "wtlE5XcJYes",
     "title": "Lemons Sonoma, Dec 3, 2022",
     "url": "https://youtu.be/wtlE5XcJYes",
@@ -1242,6 +1325,26 @@
     "uploadDate": "2022-10-08"
   },
   {
+    "videoId": "wtlE5XcJYes",
+    "title": "Lemons Sonoma, Dec 3, 2022",
+    "url": "https://youtu.be/wtlE5XcJYes",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-12-03"
+  },
+  {
     "videoId": "PF6JTNt1VDw",
     "title": "Charlie's saves, CAHA Weekend#1",
     "url": "https://youtu.be/PF6JTNt1VDw",
@@ -1262,9 +1365,9 @@
     "uploadDate": "2022-09-30"
   },
   {
-    "videoId": "wtlE5XcJYes",
-    "title": "Lemons Sonoma, Dec 3, 2022",
-    "url": "https://youtu.be/wtlE5XcJYes",
+    "videoId": "d4J0M2BcNTY",
+    "title": "christopher lamfalusi shifts game#1 8-20-22",
+    "url": "https://youtu.be/d4J0M2BcNTY",
     "isGame": false,
     "teamA": null,
     "teamB": null,
@@ -1279,7 +1382,7 @@
     "flags": [
       "no-vs"
     ],
-    "uploadDate": "2022-12-03"
+    "uploadDate": "2022-08-24"
   },
   {
     "videoId": "g9_MxYuQPaY",
@@ -3542,9 +3645,9 @@
     "uploadDate": "2018-04-12"
   },
   {
-    "videoId": "xIxw0tOMGnw",
-    "title": "Sears Pointless, 3-24-18, Stint 1, rear camera",
-    "url": "https://youtu.be/xIxw0tOMGnw",
+    "videoId": "sMyh3yDuQBo",
+    "title": "Lemons Sears Pointless 2018 - Sunday Race",
+    "url": "https://youtu.be/sMyh3yDuQBo",
     "isGame": false,
     "teamA": null,
     "teamB": null,
@@ -3559,7 +3662,7 @@
     "flags": [
       "no-vs"
     ],
-    "uploadDate": "2018-04-11"
+    "uploadDate": "2018-03-25"
   },
   {
     "videoId": "S7vpsIYT54Y",
@@ -3662,9 +3765,9 @@
     "uploadDate": "2018-03-26"
   },
   {
-    "videoId": "sMyh3yDuQBo",
-    "title": "Lemons Sears Pointless 2018 - Sunday Race",
-    "url": "https://youtu.be/sMyh3yDuQBo",
+    "videoId": "LKnHcAMWAB0",
+    "title": "Sunday Morning Oops - Sears Pointless 2018",
+    "url": "https://youtu.be/LKnHcAMWAB0",
     "isGame": false,
     "teamA": null,
     "teamB": null,
@@ -3679,7 +3782,7 @@
     "flags": [
       "no-vs"
     ],
-    "uploadDate": "2018-03-25"
+    "uploadDate": "2018-03-26"
   },
   {
     "videoId": "nLAmQSEyodQ",
@@ -4662,126 +4765,6 @@
     "uploadDate": "2016-03-04"
   },
   {
-    "videoId": "Qw6vRcJ_0wA",
-    "title": "Lap of Thunderhill West, 1:35:45, 10-27-14",
-    "url": "https://youtu.be/Qw6vRcJ_0wA",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
-    "videoId": "_2vmUkEe2Rg",
-    "title": "2014 Thunderhill 24 hours of Lemons",
-    "url": "https://youtu.be/_2vmUkEe2Rg",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
-    "videoId": "jhnrUFzvY9U",
-    "title": "Golf R Thunderhill West 1:35:86 10-27-14",
-    "url": "https://youtu.be/jhnrUFzvY9U",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
-    "videoId": "pdIkHcj-gDs",
-    "title": "Golf R Thunderhill West 1:36.13 reference lap",
-    "url": "https://youtu.be/pdIkHcj-gDs",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
-    "videoId": "z1D_o0LwGfc",
-    "title": "99 Miata Thunderhill West 1:38.47 10-27-14",
-    "url": "https://youtu.be/z1D_o0LwGfc",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
-    "videoId": "HOBA8mkBwWo",
-    "title": "LeMons Button Turrible 2015 - Trent's fastest lap",
-    "url": "https://youtu.be/HOBA8mkBwWo",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-03-04"
-  },
-  {
     "videoId": "TjnLW3Lph3c",
     "title": "LeMons Button Turrible 2015 - Mike's fastest lap",
     "url": "https://youtu.be/TjnLW3Lph3c",
@@ -4840,6 +4823,126 @@
       "no-vs"
     ],
     "uploadDate": "2016-03-04"
+  },
+  {
+    "videoId": "ddyPfh6JhGs",
+    "title": "Lemons Sonoma December '15",
+    "url": "https://youtu.be/ddyPfh6JhGs",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2016-03-04"
+  },
+  {
+    "videoId": "hSDDLmpRFnQ",
+    "title": "24 Hours of Lemons, Arse-freeze-apalooza, Sonoma, Dec '15",
+    "url": "https://youtu.be/hSDDLmpRFnQ",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2015-12-11"
+  },
+  {
+    "videoId": "behcsKLMLIo",
+    "title": "24 Hours of Lemons, Arse-freeze-apalooza, Sonoma, Dec '15",
+    "url": "https://youtu.be/behcsKLMLIo",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2015-12-11"
+  },
+  {
+    "videoId": "uNYY2suuTxA",
+    "title": "Reed's Fastest Lap,  24 hours of Lemons @ T-hill, September 2015",
+    "url": "https://youtu.be/uNYY2suuTxA",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2015-09-16"
+  },
+  {
+    "videoId": "hqUsQ7Yjg_k",
+    "title": "Nikko's Fastest Lap,  24 hours of Lemons @ T-hill, September 2015",
+    "url": "https://youtu.be/hqUsQ7Yjg_k",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2015-09-16"
+  },
+  {
+    "videoId": "RCbPLjMtqjI",
+    "title": "Trent's Fastest Lap,  24 hours of Lemons @ T-hill, September 2015",
+    "url": "https://youtu.be/RCbPLjMtqjI",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2015-09-16"
   },
   {
     "videoId": "WdYdl_pq_kE",
