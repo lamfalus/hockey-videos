@@ -111056,6 +111056,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62976"
   },
   {
+    "gameId": 63099,
+    "season": 33,
+    "date": "2026-10-16",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63099"
+  },
+  {
     "gameId": 63108,
     "season": 33,
     "date": "2026-10-16",
@@ -125367,6 +125378,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64822"
   },
   {
+    "gameId": 64977,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Santa Margarita Catholic (SMCHS)",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64977"
+  },
+  {
+    "gameId": 64978,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Santa Margarita Catholic (SMCHS)",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64978"
+  },
+  {
     "gameId": 64989,
     "season": 33,
     "date": "2026-11-27",
@@ -125642,6 +125675,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64823"
   },
   {
+    "gameId": 64979,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Santa Margarita Catholic (SMCHS)",
+    "awayGoals": 2,
+    "homeGoals": 7,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64979"
+  },
+  {
+    "gameId": 64980,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Santa Margarita Catholic (SMCHS)",
+    "awayGoals": 0,
+    "homeGoals": 5,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64980"
+  },
+  {
     "gameId": 64987,
     "season": 33,
     "date": "2026-11-28",
@@ -125840,6 +125895,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64824"
   },
   {
+    "gameId": 64982,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Away",
+    "home": "Santa Margarita Catholic (SMCHS)",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64982"
+  },
+  {
     "gameId": 64990,
     "season": 33,
     "date": "2026-11-29",
@@ -125948,6 +126014,17 @@
     "homeGoals": 4,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63112"
+  },
+  {
+    "gameId": 63113,
+    "season": 33,
+    "date": "2026-12-03",
+    "away": "Away",
+    "home": "California Bears 16AA",
+    "awayGoals": 3,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63113"
   },
   {
     "gameId": 64490,
@@ -126247,6 +126324,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62951"
   },
   {
+    "gameId": 63114,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "California Bears 16AA",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63114"
+  },
+  {
     "gameId": 63462,
     "season": 33,
     "date": "2026-12-04",
@@ -126256,6 +126344,17 @@
     "homeGoals": 3,
     "level": "Girls 19AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63462"
+  },
+  {
+    "gameId": 63463,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "San Jose Jr. Sharks Girls 19AAA",
+    "home": "Home",
+    "awayGoals": 0,
+    "homeGoals": 6,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63463"
   },
   {
     "gameId": 64491,
@@ -129140,6 +129239,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65349"
   },
   {
+    "gameId": 65434,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 6,
+    "homeGoals": 3,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65434"
+  },
+  {
+    "gameId": 65435,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 2,
+    "homeGoals": 2,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65435"
+  },
+  {
     "gameId": 56631,
     "season": 33,
     "date": "2026-12-12",
@@ -129457,6 +129578,28 @@
     "homeGoals": 3,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65351"
+  },
+  {
+    "gameId": 65436,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 1,
+    "homeGoals": 1,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65436"
+  },
+  {
+    "gameId": 65437,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65437"
   },
   {
     "gameId": 56391,
@@ -130601,6 +130744,17 @@
     "homeGoals": 3,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65287"
+  },
+  {
+    "gameId": 65438,
+    "season": 33,
+    "date": "2026-12-13",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls 16AAA",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65438"
   },
   {
     "gameId": 65439,
