@@ -1225,6 +1225,126 @@
     "uploadDate": "2022-12-03"
   },
   {
+    "videoId": "4B_KpD_7__U",
+    "title": "Deleted video",
+    "url": "https://youtu.be/4B_KpD_7__U",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
+    "videoId": "k5zPPQ-z0rY",
+    "title": "Deleted video",
+    "url": "https://youtu.be/k5zPPQ-z0rY",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
+    "videoId": "vASL-hAy6oU",
+    "title": "Deleted video",
+    "url": "https://youtu.be/vASL-hAy6oU",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
+    "videoId": "Q9jIwuvJIz0",
+    "title": "Deleted video",
+    "url": "https://youtu.be/Q9jIwuvJIz0",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
+    "videoId": "m8MfjtRz2OE",
+    "title": "Deleted video",
+    "url": "https://youtu.be/m8MfjtRz2OE",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
+    "videoId": "vMSm6BB-KQk",
+    "title": "Deleted video",
+    "url": "https://youtu.be/vMSm6BB-KQk",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2023-01-03"
+  },
+  {
     "videoId": "wtlE5XcJYes",
     "title": "Lemons Sonoma, Dec 3, 2022",
     "url": "https://youtu.be/wtlE5XcJYes",
@@ -1245,8 +1365,428 @@
     "uploadDate": "2022-12-03"
   },
   {
+    "videoId": "QvvbEOGj90U",
+    "title": "Deleted video",
+    "url": "https://youtu.be/QvvbEOGj90U",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "wmgcLldt4S0",
+    "title": "Deleted video",
+    "url": "https://youtu.be/wmgcLldt4S0",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "5tPMBJ6XF4M",
+    "title": "Deleted video",
+    "url": "https://youtu.be/5tPMBJ6XF4M",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "Lwd5Ze6lj7c",
+    "title": "Deleted video",
+    "url": "https://youtu.be/Lwd5Ze6lj7c",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "c8hXrs79bQw",
+    "title": "Deleted video",
+    "url": "https://youtu.be/c8hXrs79bQw",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "MO-FyXvenms",
+    "title": "Deleted video",
+    "url": "https://youtu.be/MO-FyXvenms",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "GE2qkMeIpMA",
+    "title": "Deleted video",
+    "url": "https://youtu.be/GE2qkMeIpMA",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "VT1TFNvt_AA",
+    "title": "Deleted video",
+    "url": "https://youtu.be/VT1TFNvt_AA",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "TZ3JHjS4Ok4",
+    "title": "Deleted video",
+    "url": "https://youtu.be/TZ3JHjS4Ok4",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "hrDjaNEhqvc",
+    "title": "Deleted video",
+    "url": "https://youtu.be/hrDjaNEhqvc",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "2cav_PAbg6o",
+    "title": "Deleted video",
+    "url": "https://youtu.be/2cav_PAbg6o",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "YEaFVt-SHbw",
+    "title": "Deleted video",
+    "url": "https://youtu.be/YEaFVt-SHbw",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "j40BbQ9ZW8Q",
+    "title": "Deleted video",
+    "url": "https://youtu.be/j40BbQ9ZW8Q",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "jJy8nmGsNfM",
+    "title": "Deleted video",
+    "url": "https://youtu.be/jJy8nmGsNfM",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "6gqLze0phRQ",
+    "title": "Deleted video",
+    "url": "https://youtu.be/6gqLze0phRQ",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
+    "videoId": "QaRdQshTRtg",
+    "title": "Deleted video",
+    "url": "https://youtu.be/QaRdQshTRtg",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-02"
+  },
+  {
+    "videoId": "qTxxnSzQdrY",
+    "title": "Deleted video",
+    "url": "https://youtu.be/qTxxnSzQdrY",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-31"
+  },
+  {
+    "videoId": "MAzx8n6cMfw",
+    "title": "Deleted video",
+    "url": "https://youtu.be/MAzx8n6cMfw",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-30"
+  },
+  {
+    "videoId": "dZ4cbLmSsn4",
+    "title": "Deleted video",
+    "url": "https://youtu.be/dZ4cbLmSsn4",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-30"
+  },
+  {
+    "videoId": "sVodfgXo-1M",
+    "title": "Deleted video",
+    "url": "https://youtu.be/sVodfgXo-1M",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-30"
+  },
+  {
+    "videoId": "BZMeYazZ0Cc",
+    "title": "Deleted video",
+    "url": "https://youtu.be/BZMeYazZ0Cc",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-30"
+  },
+  {
     "videoId": "C_c3f2ZqE_4",
-    "title": "RyanR",
+    "title": "Deleted video",
     "url": "https://youtu.be/C_c3f2ZqE_4",
     "isGame": false,
     "teamA": null,
@@ -1265,8 +1805,168 @@
     "uploadDate": "2022-10-30"
   },
   {
+    "videoId": "igs9OMPzUO8",
+    "title": "Deleted video",
+    "url": "https://youtu.be/igs9OMPzUO8",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-30"
+  },
+  {
+    "videoId": "OwobLXVHGJw",
+    "title": "Deleted video",
+    "url": "https://youtu.be/OwobLXVHGJw",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-23"
+  },
+  {
+    "videoId": "uMbtkPlKsWg",
+    "title": "Deleted video",
+    "url": "https://youtu.be/uMbtkPlKsWg",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-17"
+  },
+  {
+    "videoId": "ZhzHpTsO8eY",
+    "title": "Deleted video",
+    "url": "https://youtu.be/ZhzHpTsO8eY",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-16"
+  },
+  {
+    "videoId": "0Btl7Ixuh8k",
+    "title": "Deleted video",
+    "url": "https://youtu.be/0Btl7Ixuh8k",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-15"
+  },
+  {
+    "videoId": "zoIvzxFcP4c",
+    "title": "Deleted video",
+    "url": "https://youtu.be/zoIvzxFcP4c",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-15"
+  },
+  {
+    "videoId": "vERIReKxRPE",
+    "title": "Deleted video",
+    "url": "https://youtu.be/vERIReKxRPE",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-15"
+  },
+  {
+    "videoId": "xGGPYtBwBbI",
+    "title": "Deleted video",
+    "url": "https://youtu.be/xGGPYtBwBbI",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-10"
+  },
+  {
     "videoId": "Aecyhm-XqBU",
-    "title": "3v3 Katerina Game #1",
+    "title": "Deleted video",
     "url": "https://youtu.be/Aecyhm-XqBU",
     "isGame": false,
     "teamA": null,
@@ -1286,7 +1986,7 @@
   },
   {
     "videoId": "zYFmynKCPN4",
-    "title": "3v3 Katerina Game #2",
+    "title": "Deleted video",
     "url": "https://youtu.be/zYFmynKCPN4",
     "isGame": false,
     "teamA": null,
@@ -1306,8 +2006,208 @@
   },
   {
     "videoId": "fF9uaZ6x8WQ",
-    "title": "3v3 Katerina Game #3",
+    "title": "Deleted video",
     "url": "https://youtu.be/fF9uaZ6x8WQ",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "P2PdT4FU2aA",
+    "title": "Deleted video",
+    "url": "https://youtu.be/P2PdT4FU2aA",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "e3uhE1ZED1A",
+    "title": "Deleted video",
+    "url": "https://youtu.be/e3uhE1ZED1A",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "qdFu47krf7Y",
+    "title": "Deleted video",
+    "url": "https://youtu.be/qdFu47krf7Y",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "eKYCF93Xw3w",
+    "title": "Deleted video",
+    "url": "https://youtu.be/eKYCF93Xw3w",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "oi1S27XJLNs",
+    "title": "Deleted video",
+    "url": "https://youtu.be/oi1S27XJLNs",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "x20ZB6uzll0",
+    "title": "Deleted video",
+    "url": "https://youtu.be/x20ZB6uzll0",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "b5neavTAZa8",
+    "title": "Deleted video",
+    "url": "https://youtu.be/b5neavTAZa8",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "RNbS2XiEVro",
+    "title": "Deleted video",
+    "url": "https://youtu.be/RNbS2XiEVro",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "wa_2-i7P5dk",
+    "title": "Deleted video",
+    "url": "https://youtu.be/wa_2-i7P5dk",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "kv9wNI01Y6c",
+    "title": "Deleted video",
+    "url": "https://youtu.be/kv9wNI01Y6c",
     "isGame": false,
     "teamA": null,
     "teamB": null,
