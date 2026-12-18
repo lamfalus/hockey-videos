@@ -126566,6 +126566,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65221"
   },
   {
+    "gameId": 65248,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 14AAA",
+    "awayGoals": 9,
+    "homeGoals": 2,
+    "level": "14U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65248"
+  },
+  {
     "gameId": 65252,
     "season": 33,
     "date": "2026-12-04",
@@ -127422,6 +127433,28 @@
     "homeGoals": 9,
     "level": "Girls 14AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65222"
+  },
+  {
+    "gameId": 65249,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 14AAA",
+    "awayGoals": 14,
+    "homeGoals": 0,
+    "level": "14U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65249"
+  },
+  {
+    "gameId": 65250,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 14AAA",
+    "awayGoals": 5,
+    "homeGoals": 1,
+    "level": "14U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65250"
   },
   {
     "gameId": 65254,
@@ -128929,6 +128962,17 @@
     "homeGoals": 3,
     "level": "14U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65243"
+  },
+  {
+    "gameId": 65251,
+    "season": 33,
+    "date": "2026-12-06",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 14AAA",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "14U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65251"
   },
   {
     "gameId": 65255,
