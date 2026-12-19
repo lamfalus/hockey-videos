@@ -130843,5 +130843,49 @@
     "homeGoals": 3,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63265"
+  },
+  {
+    "gameId": 65384,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "San Diego Jr. Gulls 16AA",
+    "awayGoals": 0,
+    "homeGoals": 1,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65384"
+  },
+  {
+    "gameId": 65394,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "Orange County OC Hockey (2) 14UAA 14AA",
+    "awayGoals": 1,
+    "homeGoals": 0,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65394"
+  },
+  {
+    "gameId": 65440,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65440"
+  },
+  {
+    "gameId": 65441,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 7,
+    "homeGoals": 0,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65441"
   }
 ]
