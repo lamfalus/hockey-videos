@@ -130887,5 +130887,16 @@
     "homeGoals": 0,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65441"
+  },
+  {
+    "gameId": 58267,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Mateo Black Stars 10B-2",
+    "home": "Lake Tahoe Grizzlies 10B",
+    "awayGoals": 1,
+    "homeGoals": 11,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58267"
   }
 ]
