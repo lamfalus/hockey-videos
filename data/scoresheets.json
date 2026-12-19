@@ -130889,6 +130889,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65441"
   },
   {
+    "gameId": 57650,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Fresno Jr. Monsters 14BB",
+    "home": "Oakland Bears 14BB",
+    "awayGoals": 5,
+    "homeGoals": 4,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57650"
+  },
+  {
     "gameId": 58267,
     "season": 33,
     "date": "2026-12-19",
