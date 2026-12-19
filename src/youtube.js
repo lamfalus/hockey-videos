@@ -59,8 +59,17 @@ export async function authorize() {
   return client;
 }
 
-/** Fetch every upload on the authenticated channel (includes Unlisted). */
-export async function fetchAllUploads(auth, { onProgress } = {}) {
+/**
+ * Fetch every upload on the authenticated channel (includes Unlisted).
+ *
+ * The uploads playlist pages unreliably on a channel this size: some videos
+ * come back twice and as many are silently skipped, and which ones shifts from
+ * run to run. So the playlist is only used to discover IDs; those are merged
+ * with `knownIds` (everything seen on earlier runs) and each one is looked up
+ * directly with videos.list, which always returns a video that exists and
+ * never one that was deleted.
+ */
+export async function fetchAllUploads(auth, { onProgress, knownIds = [] } = {}) {
   const youtube = google.youtube({ version: "v3", auth });
 
   const chan = await youtube.channels.list({ part: ["contentDetails"], mine: true });
@@ -68,42 +77,46 @@ export async function fetchAllUploads(auth, { onProgress } = {}) {
     chan.data.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
   if (!uploadsPlaylist) throw new Error("Could not find the channel's uploads playlist.");
 
-  const videos = [];
+  const ids = new Set();
   let pageToken;
   do {
     const res = await youtube.playlistItems.list({
-      part: ["snippet", "contentDetails"],
+      part: ["contentDetails"],
       playlistId: uploadsPlaylist,
       maxResults: 50,
       pageToken,
     });
     for (const item of res.data.items ?? []) {
-      const publishedAt =
-        item.contentDetails?.videoPublishedAt || item.snippet?.publishedAt || null;
+      if (item.contentDetails?.videoId) ids.add(item.contentDetails.videoId);
+    }
+    pageToken = res.data.nextPageToken;
+    if (onProgress) onProgress(ids.size);
+  } while (pageToken);
+  for (const id of knownIds) ids.add(id);
+
+  // liveStreamingDetails is present on anything that was (or is) a live
+  // stream, even after it ends; regular uploads never have one.
+  const videos = [];
+  const all = [...ids];
+  for (let i = 0; i < all.length; i += 50) {
+    const res = await youtube.videos.list({
+      part: ["snippet", "liveStreamingDetails"],
+      id: all.slice(i, i + 50),
+      maxResults: 50,
+    });
+    for (const item of res.data.items ?? []) {
+      const publishedAt = item.snippet?.publishedAt || null;
       videos.push({
-        videoId: item.contentDetails?.videoId,
+        videoId: item.id,
         title: item.snippet?.title ?? "",
         description: item.snippet?.description ?? "",
         publishedAt,
         uploadDate: publishedAt ? publishedAt.slice(0, 10) : null,
+        isLiveStream: Boolean(item.liveStreamingDetails),
       });
     }
-    pageToken = res.data.nextPageToken;
-    if (onProgress) onProgress(videos.length);
-  } while (pageToken);
-
-  // playlistItems can't tell an upload from a live broadcast. videos.list can:
-  // anything that was (or is) a live stream keeps a liveStreamingDetails block
-  // even after it ends; regular uploads never have one.
-  const live = new Set();
-  for (let i = 0; i < videos.length; i += 50) {
-    const ids = videos.slice(i, i + 50).map((v) => v.videoId).filter(Boolean);
-    const res = await youtube.videos.list({ part: ["liveStreamingDetails"], id: ids, maxResults: 50 });
-    for (const item of res.data.items ?? []) {
-      if (item.liveStreamingDetails) live.add(item.id);
-    }
   }
-  for (const v of videos) v.isLiveStream = live.has(v.videoId);
+  videos.sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
 
   return videos;
 }

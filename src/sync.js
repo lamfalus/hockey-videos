@@ -24,8 +24,16 @@ async function writeJson(name, obj) {
 console.log("Authorizing…");
 const auth = await authorize();
 
+// Last run's pull, so videos the playlist skips this time aren't dropped.
+let knownIds = [];
+try {
+  const prev = JSON.parse(await fs.readFile(path.join(DATA_DIR, "videos.raw.json"), "utf8"));
+  knownIds = prev.map((v) => v.videoId).filter(Boolean);
+} catch { /* first run: nothing cached yet */ }
+
 console.log("Fetching uploads (this pages through the whole channel)…");
 const raw = await fetchAllUploads(auth, {
+  knownIds,
   onProgress: (n) => process.stdout.write(`\r  fetched ${n} videos…`),
 });
 process.stdout.write("\n");
