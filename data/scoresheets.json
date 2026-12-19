@@ -130931,5 +130931,16 @@
     "homeGoals": 9,
     "level": "12U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60183"
+  },
+  {
+    "gameId": 63056,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Jose Jr. Sharks Girls 14AAA",
+    "home": "Tri-Valley Lady Blue Devils 14AAA",
+    "awayGoals": 1,
+    "homeGoals": 10,
+    "level": "Girls 14AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63056"
   }
 ]
