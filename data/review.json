@@ -704,26 +704,6 @@
     "uploadDate": "2023-12-04"
   },
   {
-    "videoId": "GUmk0SEWLkw",
-    "title": "Lemons Sonoma Dec. '23 - Sunday 2",
-    "url": "https://youtu.be/GUmk0SEWLkw",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2023-12-04"
-  },
-  {
     "videoId": "Gv5wlHI0gsk",
     "title": "Lemons Sonoma Dec. '23 - Sunday",
     "url": "https://youtu.be/Gv5wlHI0gsk",
@@ -782,26 +762,6 @@
       "no-vs"
     ],
     "uploadDate": "2023-10-30"
-  },
-  {
-    "videoId": "XaUPWzafob0",
-    "title": "Lemons Sonoma Dec. '23 - Saturday",
-    "url": "https://youtu.be/XaUPWzafob0",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2023-12-02"
   },
   {
     "videoId": "J1DAugjvHO0",
@@ -1184,26 +1144,6 @@
     "uploadDate": "2022-12-03"
   },
   {
-    "videoId": "wtlE5XcJYes",
-    "title": "Lemons Sonoma, Dec 3, 2022",
-    "url": "https://youtu.be/wtlE5XcJYes",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2022-12-03"
-  },
-  {
     "videoId": "C_c3f2ZqE_4",
     "title": "RyanR",
     "url": "https://youtu.be/C_c3f2ZqE_4",
@@ -1282,26 +1222,6 @@
       "no-vs"
     ],
     "uploadDate": "2022-10-08"
-  },
-  {
-    "videoId": "wtlE5XcJYes",
-    "title": "Lemons Sonoma, Dec 3, 2022",
-    "url": "https://youtu.be/wtlE5XcJYes",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2022-12-03"
   },
   {
     "videoId": "PF6JTNt1VDw",
@@ -3544,26 +3464,6 @@
     "uploadDate": "2018-05-19"
   },
   {
-    "videoId": "sMyh3yDuQBo",
-    "title": "Lemons Sears Pointless 2018 - Sunday Race",
-    "url": "https://youtu.be/sMyh3yDuQBo",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2018-03-25"
-  },
-  {
     "videoId": "0KLQLLP4Lgg",
     "title": "Sears Pointless, 3-24-18, Stint 2, rear camera",
     "url": "https://youtu.be/0KLQLLP4Lgg",
@@ -3622,26 +3522,6 @@
       "no-vs"
     ],
     "uploadDate": "2018-04-11"
-  },
-  {
-    "videoId": "sMyh3yDuQBo",
-    "title": "Lemons Sears Pointless 2018 - Sunday Race",
-    "url": "https://youtu.be/sMyh3yDuQBo",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2018-03-25"
   },
   {
     "videoId": "YhkxOVyttdQ",
@@ -3784,6 +3664,26 @@
     "uploadDate": "2018-03-26"
   },
   {
+    "videoId": "sMyh3yDuQBo",
+    "title": "Lemons Sears Pointless 2018 - Sunday Race",
+    "url": "https://youtu.be/sMyh3yDuQBo",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2018-03-25"
+  },
+  {
     "videoId": "A8CklIyc_3g",
     "title": "Lemons ArseFreezapolooza 2017 - Saturday Race",
     "url": "https://youtu.be/A8CklIyc_3g",
@@ -3844,26 +3744,6 @@
     "uploadDate": "2017-12-06"
   },
   {
-    "videoId": "Xg-rNSzhRaY",
-    "title": "Lemons ArseFreezapolooza 2017 - Saturday Race",
-    "url": "https://youtu.be/Xg-rNSzhRaY",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2017-10-21"
-  },
-  {
     "videoId": "uyVt0KosPNQ",
     "title": "Simraceway F3 Experience - Nov. 4, 2017",
     "url": "https://youtu.be/uyVt0KosPNQ",
@@ -3902,6 +3782,26 @@
       "no-vs"
     ],
     "uploadDate": "2017-12-01"
+  },
+  {
+    "videoId": "Xg-rNSzhRaY",
+    "title": "Lemons ArseFreezapolooza 2017 - Saturday Race",
+    "url": "https://youtu.be/Xg-rNSzhRaY",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2017-10-21"
   },
   {
     "videoId": "5UmADGP_9Pc",

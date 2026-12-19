@@ -8464,24 +8464,26 @@
     "uploadDate": "2024-02-21"
   },
   {
-    "videoId": "XDBgIjGDs3c",
-    "title": "12AA GSE-1 vs Utah Jr. Grizzlies 11-18-2023 (LB)",
-    "url": "https://youtu.be/XDBgIjGDs3c",
+    "videoId": "J2LIlANNE2c",
+    "title": "15AAA JR. SHARKS VS COLORADO THUNDERBIRDS, 18 Feb 2024",
+    "url": "https://youtu.be/J2LIlANNE2c",
     "isGame": true,
-    "teamA": "12AA GSE-1",
-    "teamB": "Utah Jr. Grizzlies (LB)",
-    "date": "2023-11-18",
+    "teamA": "15AAA JR. SHARKS",
+    "teamB": "COLORADO THUNDERBIRDS",
+    "date": "2024-02-18",
     "dateSource": "title",
-    "dateFormat": "m-d-y",
+    "dateFormat": "d-mon-y",
     "gameNum": null,
     "isScrimmage": false,
     "source": null,
-    "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-drift"
-    ],
-    "uploadDate": "2024-03-05"
+    "result": {
+      "outcome": "Win",
+      "for": null,
+      "against": null
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2024-02-21"
   },
   {
     "videoId": "WcLQcuKT7aw",
@@ -9480,24 +9482,48 @@
     "uploadDate": "2023-12-11"
   },
   {
-    "videoId": "XDBgIjGDs3c",
-    "title": "12AA GSE-1 vs Utah Jr. Grizzlies 11-18-2023 (LB)",
-    "url": "https://youtu.be/XDBgIjGDs3c",
+    "videoId": "cYtFrUJqems",
+    "title": "OAKLAND BEARS VS 10-3 COUGARS, 3-Dec-23",
+    "url": "https://youtu.be/cYtFrUJqems",
     "isGame": true,
-    "teamA": "12AA GSE-1",
-    "teamB": "Utah Jr. Grizzlies (LB)",
-    "date": "2023-11-18",
+    "teamA": "OAKLAND BEARS",
+    "teamB": "10-3 COUGARS",
+    "date": "2023-12-03",
     "dateSource": "title",
-    "dateFormat": "m-d-y",
+    "dateFormat": "d-mon-y",
     "gameNum": null,
     "isScrimmage": false,
     "source": null,
-    "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-drift"
-    ],
-    "uploadDate": "2024-03-05"
+    "result": {
+      "outcome": "Win",
+      "for": 12,
+      "against": 2
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2023-12-04"
+  },
+  {
+    "videoId": "ukOFHAtrx20",
+    "title": "15AAA JR. SHARKS VS JR. DUCKS, 2-Dec-23",
+    "url": "https://youtu.be/ukOFHAtrx20",
+    "isGame": true,
+    "teamA": "15AAA JR. SHARKS",
+    "teamB": "JR. DUCKS",
+    "date": "2023-12-02",
+    "dateSource": "title",
+    "dateFormat": "d-mon-y",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Loss",
+      "for": 2,
+      "against": 5
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2023-12-04"
   },
   {
     "videoId": "uJ9nTPAj-E4",
@@ -10400,6 +10426,28 @@
       "outcome": "Loss",
       "for": 3,
       "against": 6
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2023-10-07"
+  },
+  {
+    "videoId": "yM3cGGI0NZ4",
+    "title": "12AA GSE-1 vs. AHU Silver Knights (LB), 10-6-2023",
+    "url": "https://youtu.be/yM3cGGI0NZ4",
+    "isGame": true,
+    "teamA": "12AA GSE-1",
+    "teamB": "AHU Silver Knights (LB)",
+    "date": "2023-10-06",
+    "dateSource": "title",
+    "dateFormat": "m-d-y",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Win",
+      "for": null,
+      "against": null
     },
     "confidence": "high",
     "flags": [],
@@ -13056,13 +13104,33 @@
     "uploadDate": "2022-11-13"
   },
   {
-    "videoId": "4B_KpD_7__U",
-    "title": "10U Cougars vs Capital Thunder, 10-16-22",
-    "url": "https://youtu.be/4B_KpD_7__U",
+    "videoId": "aDODFa5-3YY",
+    "title": "14AA-1 GSE vs Jr  Golden Knights, game#3 8-21122",
+    "url": "https://youtu.be/aDODFa5-3YY",
     "isGame": true,
-    "teamA": "10U Cougars",
-    "teamB": "Capital Thunder",
-    "date": "2022-10-16",
+    "teamA": "14AA-1 GSE",
+    "teamB": "Jr Golden Knights, game#3 8-21122",
+    "date": "2022-11-12",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing"
+    ],
+    "uploadDate": "2022-11-12"
+  },
+  {
+    "videoId": "AUT2JviNnyY",
+    "title": "14AA-1 GSE vs Jr  Golden Knights, game#2 8-20-22",
+    "url": "https://youtu.be/AUT2JviNnyY",
+    "isGame": true,
+    "teamA": "14AA-1 GSE",
+    "teamB": "Jr Golden Knights, game#2",
+    "date": "2022-08-20",
     "dateSource": "title",
     "dateFormat": "m-d-y",
     "gameNum": null,
@@ -13073,16 +13141,16 @@
     "flags": [
       "date-drift"
     ],
-    "uploadDate": "2023-01-03"
+    "uploadDate": "2022-11-12"
   },
   {
-    "videoId": "k5zPPQ-z0rY",
-    "title": "10U Cougars vs Sharks 10-3, 10-23-22",
-    "url": "https://youtu.be/k5zPPQ-z0rY",
+    "videoId": "wr1ZmPJndOI",
+    "title": "14AA-1 GSE vs Jr  Golden Knights, game#1 8-20-22",
+    "url": "https://youtu.be/wr1ZmPJndOI",
     "isGame": true,
-    "teamA": "10U Cougars",
-    "teamB": "Sharks 10-3",
-    "date": "2022-10-23",
+    "teamA": "14AA-1 GSE",
+    "teamB": "Jr Golden Knights, game#1",
+    "date": "2022-08-20",
     "dateSource": "title",
     "dateFormat": "m-d-y",
     "gameNum": null,
@@ -13093,16 +13161,16 @@
     "flags": [
       "date-drift"
     ],
-    "uploadDate": "2023-01-03"
+    "uploadDate": "2022-11-12"
   },
   {
-    "videoId": "vASL-hAy6oU",
-    "title": "10U Cougars-1 vs Jr. Sharks-2, 10-2-22",
-    "url": "https://youtu.be/vASL-hAy6oU",
+    "videoId": "vzcc2YOnz1c",
+    "title": "GSEE 14AA-1 vs Blackhawks 9-18-2022",
+    "url": "https://youtu.be/vzcc2YOnz1c",
     "isGame": true,
-    "teamA": "10U Cougars-1",
-    "teamB": "Jr. Sharks-2",
-    "date": "2022-10-02",
+    "teamA": "GSEE 14AA-1",
+    "teamB": "Blackhawks",
+    "date": "2022-09-18",
     "dateSource": "title",
     "dateFormat": "m-d-y",
     "gameNum": null,
@@ -13113,71 +13181,25 @@
     "flags": [
       "date-drift"
     ],
-    "uploadDate": "2023-01-03"
+    "uploadDate": "2022-11-07"
   },
   {
-    "videoId": "Q9jIwuvJIz0",
-    "title": "10U Cougars vs SC Blackhawks, 10-1-22",
-    "url": "https://youtu.be/Q9jIwuvJIz0",
+    "videoId": "QvvbEOGj90U",
+    "title": "GSEE 14AA-1 vs Sylvania North Stars, 11-04-22",
+    "url": "https://youtu.be/QvvbEOGj90U",
     "isGame": true,
-    "teamA": "10U Cougars",
-    "teamB": "SC Blackhawks",
-    "date": "2022-10-01",
+    "teamA": "GSEE 14AA-1",
+    "teamB": "Sylvania North Stars",
+    "date": "2022-11-04",
     "dateSource": "title",
     "dateFormat": "m-d-y",
     "gameNum": null,
     "isScrimmage": false,
     "source": null,
     "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-drift"
-    ],
-    "uploadDate": "2023-01-03"
-  },
-  {
-    "videoId": "m8MfjtRz2OE",
-    "title": "10U Cougars vs SC Blackhawks, 10-30-2022",
-    "url": "https://youtu.be/m8MfjtRz2OE",
-    "isGame": true,
-    "teamA": "10U Cougars",
-    "teamB": "SC Blackhawks",
-    "date": "2022-10-30",
-    "dateSource": "title",
-    "dateFormat": "m-d-y",
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": {
-      "outcome": "Win",
-      "for": 6,
-      "against": 1
-    },
-    "confidence": "medium",
-    "flags": [
-      "date-drift"
-    ],
-    "uploadDate": "2023-01-03"
-  },
-  {
-    "videoId": "vMSm6BB-KQk",
-    "title": "10U Cougars vs Oakland Bears, 10-9-22",
-    "url": "https://youtu.be/vMSm6BB-KQk",
-    "isGame": true,
-    "teamA": "10U Cougars",
-    "teamB": "Oakland Bears",
-    "date": "2022-10-09",
-    "dateSource": "title",
-    "dateFormat": "m-d-y",
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "medium",
-    "flags": [
-      "date-drift"
-    ],
-    "uploadDate": "2023-01-03"
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2022-11-07"
   },
   {
     "videoId": "wmgcLldt4S0",
@@ -13887,6 +13909,24 @@
     "teamA": "8-2 Cougars",
     "teamB": "VV Jets, Game#2",
     "date": "2022-10-01",
+    "dateSource": "title",
+    "dateFormat": "m-d-y",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2022-10-08"
+  },
+  {
+    "videoId": "uRpjk89ZUcc",
+    "title": "10U Cougars vs TVBD, 9-17-22, Alexander goalie cams",
+    "url": "https://youtu.be/uRpjk89ZUcc",
+    "isGame": true,
+    "teamA": "10U Cougars",
+    "teamB": "TVBD, , Alexander goalie cams",
+    "date": "2022-09-17",
     "dateSource": "title",
     "dateFormat": "m-d-y",
     "gameNum": null,
