@@ -130920,5 +130920,16 @@
     "homeGoals": 3,
     "level": "10U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58287"
+  },
+  {
+    "gameId": 60183,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Jose Jr. Sharks 12AA-2",
+    "home": "San Jose Jr. Sharks 12AA-1",
+    "awayGoals": 0,
+    "homeGoals": 9,
+    "level": "12U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60183"
   }
 ]
