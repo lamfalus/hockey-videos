@@ -131164,6 +131164,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65567"
   },
   {
+    "gameId": 56782,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Tri-Valley Lady Blue Devils 10BB",
+    "home": "San Francisco Sabercats 10BB",
+    "awayGoals": 4,
+    "homeGoals": 13,
+    "level": "10U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56782"
+  },
+  {
+    "gameId": 58361,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "San Mateo Black Stars 10B-2",
+    "home": "Lake Tahoe Grizzlies 10B",
+    "awayGoals": 2,
+    "homeGoals": 15,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58361"
+  },
+  {
     "gameId": 60187,
     "season": 33,
     "date": "2026-12-20",
@@ -131184,6 +131206,17 @@
     "homeGoals": 12,
     "level": "10U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60193"
+  },
+  {
+    "gameId": 60199,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Lake Tahoe Grizzlies 14BB",
+    "home": "Santa Clara Blackhawks 14BB",
+    "awayGoals": 7,
+    "homeGoals": 4,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60199"
   },
   {
     "gameId": 65401,
