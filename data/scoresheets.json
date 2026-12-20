@@ -131131,6 +131131,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65386"
   },
   {
+    "gameId": 65442,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65442"
+  },
+  {
     "gameId": 65443,
     "season": 33,
     "date": "2026-12-19",
@@ -131140,5 +131151,16 @@
     "homeGoals": 4,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65443"
+  },
+  {
+    "gameId": 65567,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Diego Angels 16AA",
+    "home": "Santa Clarita Lady Flyers 16AA",
+    "awayGoals": 1,
+    "homeGoals": 6,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65567"
   }
 ]
