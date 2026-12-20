@@ -131197,6 +131197,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57653"
   },
   {
+    "gameId": 57654,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Santa Rosa Flyers 12B",
+    "home": "Oakland Bears 12B",
+    "awayGoals": 1,
+    "homeGoals": 11,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57654"
+  },
+  {
     "gameId": 58361,
     "season": 33,
     "date": "2026-12-20",
@@ -131217,6 +131228,17 @@
     "homeGoals": 3,
     "level": "12U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59482"
+  },
+  {
+    "gameId": 59483,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "San Jose Jr. Sharks 12B",
+    "home": "Vacaville Jets 12B",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59483"
   },
   {
     "gameId": 60187,
@@ -131318,6 +131340,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60928"
   },
   {
+    "gameId": 60929,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Fresno Jr. Monsters 12A",
+    "home": "Cupertino Cougars 12A",
+    "awayGoals": 3,
+    "homeGoals": 6,
+    "level": "12U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60929"
+  },
+  {
+    "gameId": 62276,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Tri-Valley Bulls 16AA",
+    "home": "Santa Clara Blackhawks 16AA",
+    "awayGoals": 8,
+    "homeGoals": 0,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62276"
+  },
+  {
     "gameId": 63201,
     "season": 33,
     "date": "2026-12-20",
@@ -131327,6 +131371,17 @@
     "homeGoals": 2,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63201"
+  },
+  {
+    "gameId": 64996,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "San Jose Girls Varsity",
+    "home": "Fairmont Girls HS",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "High School Girls Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64996"
   },
   {
     "gameId": 65401,
