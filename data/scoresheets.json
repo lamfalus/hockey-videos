@@ -131021,6 +131021,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58335"
   },
   {
+    "gameId": 58927,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Fresno Jr. Monsters Girls 10B",
+    "home": "Stockton Colts Girls 10B",
+    "awayGoals": 0,
+    "homeGoals": 11,
+    "level": "10U B West",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58927"
+  },
+  {
     "gameId": 60183,
     "season": 33,
     "date": "2026-12-19",
@@ -131052,6 +131063,17 @@
     "homeGoals": 9,
     "level": "10U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60185"
+  },
+  {
+    "gameId": 60186,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Tri-Valley Blue Devils 16A",
+    "home": "Santa Clara Blackhawks 16A",
+    "awayGoals": 10,
+    "homeGoals": 1,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60186"
   },
   {
     "gameId": 60919,
