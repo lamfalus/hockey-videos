@@ -130889,6 +130889,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65441"
   },
   {
+    "gameId": 56447,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Jose Jr. Sharks 12B",
+    "home": "Santa Rosa Flyers 12B",
+    "awayGoals": 10,
+    "homeGoals": 0,
+    "level": "12U B",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56447"
+  },
+  {
+    "gameId": 56749,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Vacaville Jets 14A",
+    "home": "San Francisco Sabercats 14A",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56749"
+  },
+  {
     "gameId": 57396,
     "season": 33,
     "date": "2026-12-19",
@@ -130909,6 +130931,17 @@
     "homeGoals": 4,
     "level": "14U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57650"
+  },
+  {
+    "gameId": 57652,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Francisco Sabercats 12BB",
+    "home": "Oakland Bears 12BB",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57652"
   },
   {
     "gameId": 58267,
