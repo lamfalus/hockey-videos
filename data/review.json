@@ -3524,6 +3524,26 @@
     "uploadDate": "2018-04-11"
   },
   {
+    "videoId": "S7vpsIYT54Y",
+    "title": "Sears Pointless, 3-24-18, Stint 3",
+    "url": "https://youtu.be/S7vpsIYT54Y",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2018-04-10"
+  },
+  {
     "videoId": "YhkxOVyttdQ",
     "title": "Sears Pointless, 3-24-18, Stint 2",
     "url": "https://youtu.be/YhkxOVyttdQ",

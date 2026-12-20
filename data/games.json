@@ -1,5 +1,27 @@
 [
   {
+    "videoId": "yDLRZAd3sSc",
+    "title": "Jr. Sharks Girls 12AAA vs Stockton Colts 12BB, 2026-12-19",
+    "url": "https://youtu.be/yDLRZAd3sSc",
+    "isGame": true,
+    "teamA": "Jr. Sharks Girls 12AAA",
+    "teamB": "Stockton Colts 12BB",
+    "date": "2026-12-19",
+    "dateSource": "title",
+    "dateFormat": "iso",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Win",
+      "for": 3,
+      "against": 2
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2026-12-20"
+  },
+  {
     "videoId": "UqLDfrqSzek",
     "title": "Jr. Sharks 14AAA vs Sioux Falls Power Hockey, 2026-12-18",
     "url": "https://youtu.be/UqLDfrqSzek",
