@@ -131307,6 +131307,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60195"
   },
   {
+    "gameId": 60196,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Tri-Valley Blue Devils 12AA-1",
+    "home": "San Jose Jr. Sharks 12AA-3",
+    "awayGoals": 9,
+    "homeGoals": 3,
+    "level": "12U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60196"
+  },
+  {
     "gameId": 60199,
     "season": 33,
     "date": "2026-12-20",
