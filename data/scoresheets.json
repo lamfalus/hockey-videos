@@ -131043,6 +131043,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58927"
   },
   {
+    "gameId": 58928,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Jose Jr. Sharks Girls 12AAA",
+    "home": "Stockton Colts 12BB",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "12U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58928"
+  },
+  {
     "gameId": 60183,
     "season": 33,
     "date": "2026-12-19",
