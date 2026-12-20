@@ -130999,6 +130999,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60184"
   },
   {
+    "gameId": 60185,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Cupertino Cougars 10A",
+    "home": "San Jose Jr. Sharks 10A-1",
+    "awayGoals": 0,
+    "homeGoals": 9,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60185"
+  },
+  {
+    "gameId": 60919,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Jose Jr. Sharks 16A-1",
+    "home": "Cupertino Cougars 16A",
+    "awayGoals": 8,
+    "homeGoals": 4,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60919"
+  },
+  {
     "gameId": 63056,
     "season": 33,
     "date": "2026-12-19",
@@ -131019,5 +131041,16 @@
     "homeGoals": 6,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65386"
+  },
+  {
+    "gameId": 65443,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "SDIA Oilers 14AA",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65443"
   }
 ]
