@@ -130900,6 +130900,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56447"
   },
   {
+    "gameId": 56632,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Lake Tahoe Grizzlies 14BB",
+    "home": "San Mateo Black Stars 14BB",
+    "awayGoals": 1,
+    "homeGoals": 6,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56632"
+  },
+  {
     "gameId": 56749,
     "season": 33,
     "date": "2026-12-19",
@@ -130909,6 +130920,17 @@
     "homeGoals": 5,
     "level": "14U A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56749"
+  },
+  {
+    "gameId": 56759,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Reno Ice 16A",
+    "home": "San Francisco Sabercats 16A",
+    "awayGoals": 0,
+    "homeGoals": 6,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56759"
   },
   {
     "gameId": 57396,
@@ -130942,6 +130964,17 @@
     "homeGoals": 4,
     "level": "14U BB",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57650"
+  },
+  {
+    "gameId": 57651,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Capital Thunder 14A",
+    "home": "Oakland Bears 14A",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57651"
   },
   {
     "gameId": 57652,
