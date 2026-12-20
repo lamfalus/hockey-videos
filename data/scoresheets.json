@@ -130944,6 +130944,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60183"
   },
   {
+    "gameId": 60184,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Stockton Colts 14A",
+    "home": "San Jose Jr. Sharks 14A-2",
+    "awayGoals": 5,
+    "homeGoals": 3,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60184"
+  },
+  {
     "gameId": 63056,
     "season": 33,
     "date": "2026-12-19",
