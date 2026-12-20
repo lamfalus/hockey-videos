@@ -131164,6 +131164,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65567"
   },
   {
+    "gameId": 60187,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Tri-Valley Blue Devils 10A-2",
+    "home": "San Jose Jr. Sharks 10A-2",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60187"
+  },
+  {
+    "gameId": 60193,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "San Mateo Black Stars 10A",
+    "home": "San Jose Jr. Sharks 10A-1",
+    "awayGoals": 0,
+    "homeGoals": 12,
+    "level": "10U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60193"
+  },
+  {
     "gameId": 65401,
     "season": 33,
     "date": "2026-12-20",
