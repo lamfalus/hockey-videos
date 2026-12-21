@@ -1,5 +1,27 @@
 [
   {
+    "videoId": "SzuGSDTlOR8",
+    "title": "Cougars 12-1 vs TriValley Blue Devils 12-2, 2026-12-20",
+    "url": "https://youtu.be/SzuGSDTlOR8",
+    "isGame": true,
+    "teamA": "Cougars 12-1",
+    "teamB": "TriValley Blue Devils 12-2",
+    "date": "2026-12-20",
+    "dateSource": "title",
+    "dateFormat": "iso",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Win",
+      "for": 3,
+      "against": 2
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2026-12-21"
+  },
+  {
     "videoId": "yDLRZAd3sSc",
     "title": "Jr. Sharks Girls 12AAA vs Stockton Colts 12BB, 2026-12-19",
     "url": "https://youtu.be/yDLRZAd3sSc",
