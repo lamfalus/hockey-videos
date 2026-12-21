@@ -13,9 +13,9 @@
     "isScrimmage": false,
     "source": null,
     "result": {
-      "outcome": "Loss",
-      "for": 2,
-      "against": 5
+      "outcome": "Win",
+      "for": 5,
+      "against": 2
     },
     "confidence": "high",
     "flags": [],
