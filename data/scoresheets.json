@@ -131384,6 +131384,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60929"
   },
   {
+    "gameId": 60930,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Santa Rosa Flyers 14BB",
+    "home": "Cupertino Cougars 14BB",
+    "awayGoals": 1,
+    "homeGoals": 10,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60930"
+  },
+  {
     "gameId": 62276,
     "season": 33,
     "date": "2026-12-20",
@@ -131426,5 +131437,16 @@
     "homeGoals": 1,
     "level": "14U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65401"
+  },
+  {
+    "gameId": 65446,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "SDIA Oilers 18AA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65446"
   }
 ]
