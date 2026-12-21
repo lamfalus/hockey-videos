@@ -131175,6 +131175,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56393"
   },
   {
+    "gameId": 56394,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Tri-Valley Blue Devils 14A",
+    "home": "Santa Rosa Flyers 14A",
+    "awayGoals": 1,
+    "homeGoals": 1,
+    "level": "14U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=56394"
+  },
+  {
     "gameId": 56533,
     "season": 33,
     "date": "2026-12-20",
@@ -131514,5 +131525,16 @@
     "homeGoals": 4,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65446"
+  },
+  {
+    "gameId": 65569,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 13AAA",
+    "awayGoals": 2,
+    "homeGoals": 6,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65569"
   }
 ]
