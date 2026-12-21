@@ -131340,6 +131340,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60196"
   },
   {
+    "gameId": 60197,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Cupertino Cougars 16A",
+    "home": "San Jose Jr. Sharks 16A-2",
+    "awayGoals": 0,
+    "homeGoals": 8,
+    "level": "16U A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60197"
+  },
+  {
     "gameId": 60199,
     "season": 33,
     "date": "2026-12-20",
