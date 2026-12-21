@@ -131219,6 +131219,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57463"
   },
   {
+    "gameId": 57464,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Fresno Jr. Monsters 14BB",
+    "home": "Tri-Valley Blue Devils 14BB",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "14U BB",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=57464"
+  },
+  {
     "gameId": 57653,
     "season": 33,
     "date": "2026-12-20",
@@ -131448,6 +131459,17 @@
     "homeGoals": 0,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62276"
+  },
+  {
+    "gameId": 63060,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Los Angeles Lions 16AAA",
+    "home": "Anaheim Lady Ducks 16AAA",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63060"
   },
   {
     "gameId": 63201,
