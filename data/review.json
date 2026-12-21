@@ -1124,6 +1124,26 @@
     "uploadDate": "2022-12-03"
   },
   {
+    "videoId": "ic8gn4yQ8Pc",
+    "title": "Dylan Hit",
+    "url": "https://youtu.be/ic8gn4yQ8Pc",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-07"
+  },
+  {
     "videoId": "C_c3f2ZqE_4",
     "title": "RyanR",
     "url": "https://youtu.be/C_c3f2ZqE_4",
