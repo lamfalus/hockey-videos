@@ -132680,5 +132680,16 @@
     "homeGoals": 9,
     "level": "Varsity South",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65367"
+  },
+  {
+    "gameId": 65445,
+    "season": 33,
+    "date": "2026-12-21",
+    "away": "Away",
+    "home": "SDIA Oilers 18AA",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65445"
   }
 ]
