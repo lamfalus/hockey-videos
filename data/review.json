@@ -1,5 +1,107 @@
 [
   {
+    "videoId": "uqvkLI3AL84",
+    "title": "Girls 12AAA Jr. Sharks @ 3rd Seed @ 2nd Seed – Dec 29",
+    "url": "https://youtu.be/uqvkLI3AL84",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-23"
+  },
+  {
+    "videoId": "tkV1OpSG1l8",
+    "title": "Girls 12AAA Jr. Sharks @ 4th Seed @ 1st Seed – Dec 29",
+    "url": "https://youtu.be/tkV1OpSG1l8",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-23"
+  },
+  {
+    "videoId": "fbbflNM-_VE",
+    "title": "Girls 12AAA Jr. Sharks vs Burnaby U13 – Dec 28",
+    "url": "https://youtu.be/fbbflNM-_VE",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "Burnaby U13 – Dec 28",
+    "date": "2026-12-23",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-23"
+  },
+  {
+    "videoId": "IGgxf30IXmY",
+    "title": "Girls 12AAA Jr. Sharks vs Surrey U13 – Dec 28",
+    "url": "https://youtu.be/IGgxf30IXmY",
+    "isGame": false,
+    "teamA": "Girls 12AAA Jr. Sharks",
+    "teamB": "Surrey U13 – Dec 28",
+    "date": "2026-12-23",
+    "dateSource": "upload",
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "medium",
+    "flags": [
+      "date-missing",
+      "live-stream"
+    ],
+    "uploadDate": "2026-12-23"
+  },
+  {
+    "videoId": "0QBIXwW0A_I",
+    "title": "Girls 12AAA Jr. Sharks @ Langley Girls U13 – Dec 27",
+    "url": "https://youtu.be/0QBIXwW0A_I",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2026-12-23"
+  },
+  {
     "videoId": "1aysPqDJ3mo",
     "title": "Cougars 12-1 @ Tri Valley Blue Devils 12-2 – Dec 20",
     "url": "https://youtu.be/1aysPqDJ3mo",
@@ -1122,6 +1224,26 @@
       "no-vs"
     ],
     "uploadDate": "2022-12-03"
+  },
+  {
+    "videoId": "Tc4Ba2aoJIk",
+    "title": "Great Forecheck",
+    "url": "https://youtu.be/Tc4Ba2aoJIk",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2022-11-11"
   },
   {
     "videoId": "ic8gn4yQ8Pc",
