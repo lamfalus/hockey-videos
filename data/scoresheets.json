@@ -125345,6 +125345,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64465"
   },
   {
+    "gameId": 64481,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Aliso Viejo Avalanche 14AA",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64481"
+  },
+  {
+    "gameId": 64482,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Aliso Viejo Avalanche 14AA",
+    "awayGoals": 3,
+    "homeGoals": 9,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64482"
+  },
+  {
     "gameId": 64492,
     "season": 33,
     "date": "2026-11-27",
@@ -125829,6 +125851,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64988"
   },
   {
+    "gameId": 64999,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Rose City Pats 18AA",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64999"
+  },
+  {
     "gameId": 65018,
     "season": 33,
     "date": "2026-11-28",
@@ -126027,6 +126060,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64990"
   },
   {
+    "gameId": 65000,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Rose City Pats 18AA",
+    "home": "Home",
+    "awayGoals": 5,
+    "homeGoals": 3,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65000"
+  },
+  {
     "gameId": 65058,
     "season": 33,
     "date": "2026-11-29",
@@ -126091,6 +126135,17 @@
     "homeGoals": 2,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65200"
+  },
+  {
+    "gameId": 65201,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Rose City Pats 18AA",
+    "home": "Home",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65201"
   },
   {
     "gameId": 65245,
@@ -131659,6 +131714,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64507"
   },
   {
+    "gameId": 64995,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Fairmont Girls HS",
+    "home": "San Jose Girls Varsity",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "High School Girls Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64995"
+  },
+  {
     "gameId": 65386,
     "season": 33,
     "date": "2026-12-19",
@@ -133001,17 +133067,6 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65093"
   },
   {
-    "gameId": 65094,
-    "season": 33,
-    "date": "2026-12-20",
-    "away": "Orange County OC Hockey 16AA-2",
-    "home": "California Wave 16AA",
-    "awayGoals": 0,
-    "homeGoals": 0,
-    "level": "16U AA",
-    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65094"
-  },
-  {
     "gameId": 65095,
     "season": 33,
     "date": "2026-12-20",
@@ -133296,5 +133351,16 @@
     "homeGoals": 3,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65654"
+  },
+  {
+    "gameId": 65094,
+    "season": 33,
+    "date": "2027-02-20",
+    "away": "California Wave 16AA",
+    "home": "Orange County OC Hockey 16AA-2",
+    "awayGoals": 0,
+    "homeGoals": 0,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65094"
   }
 ]
