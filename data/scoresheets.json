@@ -131120,6 +131120,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62995"
   },
   {
+    "gameId": 63051,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63051"
+  },
+  {
+    "gameId": 63052,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63052"
+  },
+  {
     "gameId": 63265,
     "season": 33,
     "date": "2026-12-18",
@@ -131668,6 +131690,28 @@
     "homeGoals": 2,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62997"
+  },
+  {
+    "gameId": 63053,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63053"
+  },
+  {
+    "gameId": 63054,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63054"
   },
   {
     "gameId": 63056,
@@ -132999,6 +133043,17 @@
     "homeGoals": 0,
     "level": "14U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62999"
+  },
+  {
+    "gameId": 63055,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63055"
   },
   {
     "gameId": 63060,
