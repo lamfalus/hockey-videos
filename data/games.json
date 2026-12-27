@@ -1,5 +1,27 @@
 [
   {
+    "videoId": "-NtPxHJHyj4",
+    "title": "Jr. Sharks Girls 12AAA vs Langley Lightning, 2026-12-27",
+    "url": "https://youtu.be/-NtPxHJHyj4",
+    "isGame": true,
+    "teamA": "Jr. Sharks Girls 12AAA",
+    "teamB": "Langley Lightning",
+    "date": "2026-12-27",
+    "dateSource": "title",
+    "dateFormat": "iso",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Loss",
+      "for": 1,
+      "against": 3
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2026-12-27"
+  },
+  {
     "videoId": "A5aaSYl68d4",
     "title": "Jr. Sharks 14AAA vs Cleveland Barons, 2026-12-20",
     "url": "https://youtu.be/A5aaSYl68d4",
