@@ -133507,6 +133507,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63070"
   },
   {
+    "gameId": 63155,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Vacaville Jets Girls 16AA",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63155"
+  },
+  {
     "gameId": 65094,
     "season": 33,
     "date": "2027-02-20",
