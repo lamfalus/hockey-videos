@@ -133529,6 +133529,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63071"
   },
   {
+    "gameId": 63154,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Goldrush Hockey Club Girls 16AA",
+    "home": "Vacaville Jets Girls 16AA",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63154"
+  },
+  {
     "gameId": 63155,
     "season": 33,
     "date": "2026-12-27",
