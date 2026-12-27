@@ -122892,6 +122892,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63668"
   },
   {
+    "gameId": 63669,
+    "season": 33,
+    "date": "2026-11-20",
+    "away": "Away",
+    "home": "Orange County OC Hockey 16AA-1",
+    "awayGoals": 7,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63669"
+  },
+  {
     "gameId": 64501,
     "season": 33,
     "date": "2026-11-20",
@@ -126797,6 +126808,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65266"
   },
   {
+    "gameId": 65316,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 4,
+    "homeGoals": 1,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65316"
+  },
+  {
+    "gameId": 65317,
+    "season": 33,
+    "date": "2026-12-04",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 2,
+    "homeGoals": 1,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65317"
+  },
+  {
     "gameId": 65333,
     "season": 33,
     "date": "2026-12-04",
@@ -127708,6 +127741,28 @@
     "homeGoals": 2,
     "level": "Girls 12AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65302"
+  },
+  {
+    "gameId": 65318,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65318"
+  },
+  {
+    "gameId": 65319,
+    "season": 33,
+    "date": "2026-12-05",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 13AAA",
+    "awayGoals": 3,
+    "homeGoals": 5,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65319"
   },
   {
     "gameId": 65335,
@@ -131890,6 +131945,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65470"
   },
   {
+    "gameId": 65534,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 18AA",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65534"
+  },
+  {
+    "gameId": 65535,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Los Angeles Jr. Kings 18AA",
+    "home": "Home",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65535"
+  },
+  {
     "gameId": 65545,
     "season": 33,
     "date": "2026-12-19",
@@ -133373,6 +133450,17 @@
     "homeGoals": 1,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65472"
+  },
+  {
+    "gameId": 65537,
+    "season": 33,
+    "date": "2026-12-21",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 18AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65537"
   },
   {
     "gameId": 65557,
