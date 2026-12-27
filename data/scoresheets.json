@@ -133507,6 +133507,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63070"
   },
   {
+    "gameId": 63071,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "San Jose Jr. Sharks Girls 14AA",
+    "home": "Anaheim Lady Ducks 14AA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "Girls 14AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63071"
+  },
+  {
     "gameId": 63155,
     "season": 33,
     "date": "2026-12-27",
@@ -133516,6 +133527,17 @@
     "homeGoals": 2,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63155"
+  },
+  {
+    "gameId": 63156,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Delta Knights",
+    "home": "Anaheim Lady Ducks 12AA",
+    "awayGoals": 8,
+    "homeGoals": 0,
+    "level": "Girls 12AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63156"
   },
   {
     "gameId": 65094,
