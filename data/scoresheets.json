@@ -133749,6 +133749,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63068"
   },
   {
+    "gameId": 64487,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Los Angeles Lions 12AA",
+    "home": "Anaheim Lady Ducks 12AA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "Girls 12AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64487"
+  },
+  {
     "gameId": 65094,
     "season": 33,
     "date": "2027-02-20",
