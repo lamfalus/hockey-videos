@@ -117194,6 +117194,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62838"
   },
   {
+    "gameId": 63394,
+    "season": 33,
+    "date": "2026-11-03",
+    "away": "Fairmont Prep",
+    "home": "Orange Lutheran Lancers",
+    "awayGoals": 0,
+    "homeGoals": 0,
+    "level": "High School 1A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63394"
+  },
+  {
     "gameId": 63548,
     "season": 33,
     "date": "2026-11-04",
@@ -122934,6 +122945,17 @@
     "homeGoals": 1,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64518"
+  },
+  {
+    "gameId": 64532,
+    "season": 33,
+    "date": "2026-11-20",
+    "away": "Away",
+    "home": "San Diego Jr. Gulls 14AA 14AA",
+    "awayGoals": 5,
+    "homeGoals": 2,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64532"
   },
   {
     "gameId": 64533,
@@ -131439,6 +131461,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65631"
   },
   {
+    "gameId": 65687,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "San Diego Jr. Gulls 14AA 14AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65687"
+  },
+  {
     "gameId": 56447,
     "season": 33,
     "date": "2026-12-19",
@@ -131780,6 +131813,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63056"
   },
   {
+    "gameId": 63073,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Los Angeles Lions 12AAA",
+    "home": "Anaheim Lady Ducks 12AAA",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63073"
+  },
+  {
     "gameId": 63267,
     "season": 33,
     "date": "2026-12-19",
@@ -131888,6 +131932,28 @@
     "homeGoals": 5,
     "level": "14U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65404"
+  },
+  {
+    "gameId": 65406,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Capital Flames 18AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65406"
+  },
+  {
+    "gameId": 65407,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Capital Flames 18AA",
+    "awayGoals": 0,
+    "homeGoals": 5,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65407"
   },
   {
     "gameId": 65442,
@@ -132097,6 +132163,28 @@
     "homeGoals": 8,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65652"
+  },
+  {
+    "gameId": 65688,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "San Diego Jr. Gulls 14AA 14AA",
+    "home": "Home",
+    "awayGoals": 4,
+    "homeGoals": 1,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65688"
+  },
+  {
+    "gameId": 65689,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "San Diego Jr. Gulls 14AA 14AA",
+    "awayGoals": 6,
+    "homeGoals": 5,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65689"
   },
   {
     "gameId": 56393,
@@ -133287,6 +133375,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65405"
   },
   {
+    "gameId": 65408,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Capital Flames 18AA",
+    "awayGoals": 2,
+    "homeGoals": 0,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65408"
+  },
+  {
     "gameId": 65446,
     "season": 33,
     "date": "2026-12-20",
@@ -133408,6 +133507,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65670"
   },
   {
+    "gameId": 65690,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "San Diego Jr. Gulls 14AA 14AA",
+    "awayGoals": 7,
+    "homeGoals": 3,
+    "level": "14U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65690"
+  },
+  {
     "gameId": 61087,
     "season": 33,
     "date": "2026-12-21",
@@ -133428,6 +133538,17 @@
     "homeGoals": 9,
     "level": "Varsity South",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65367"
+  },
+  {
+    "gameId": 65409,
+    "season": 33,
+    "date": "2026-12-21",
+    "away": "Away",
+    "home": "Capital Flames 18AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65409"
   },
   {
     "gameId": 65445,
