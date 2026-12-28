@@ -133727,6 +133727,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64485"
   },
   {
+    "gameId": 63037,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63037"
+  },
+  {
     "gameId": 63063,
     "season": 33,
     "date": "2026-12-28",
