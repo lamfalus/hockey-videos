@@ -133518,6 +133518,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63039"
   },
   {
+    "gameId": 63061,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Anaheim Lady Ducks 16AA",
+    "home": "Goldrush Hockey Club Girls 16AA",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63061"
+  },
+  {
     "gameId": 63066,
     "season": 33,
     "date": "2026-12-27",
