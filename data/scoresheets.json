@@ -96332,7 +96332,7 @@
     "date": "2026-09-05",
     "away": "Away",
     "home": "San Jose Jr. Sharks 18AAA",
-    "awayGoals": 0,
+    "awayGoals": 3,
     "homeGoals": 1,
     "level": "18U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58984"
@@ -97999,12 +97999,23 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58983"
   },
   {
+    "gameId": 58985,
+    "season": 33,
+    "date": "2026-09-06",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks 18AAA",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58985"
+  },
+  {
     "gameId": 58986,
     "season": 33,
     "date": "2026-09-06",
     "away": "Los Angeles Jr. Kings 18AAA 18AAA",
     "home": "San Jose Jr. Sharks 18AAA",
-    "awayGoals": 0,
+    "awayGoals": 18,
     "homeGoals": 0,
     "level": "18U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58986"
@@ -99306,6 +99317,17 @@
     "homeGoals": 1,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58787"
+  },
+  {
+    "gameId": 58987,
+    "season": 33,
+    "date": "2026-09-07",
+    "away": "Los Angeles Jr. Kings 18AAA 18AAA",
+    "home": "San Jose Jr. Sharks 18AAA",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58987"
   },
   {
     "gameId": 58997,
@@ -131142,6 +131164,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59745"
   },
   {
+    "gameId": 59397,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 18AAA",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59397"
+  },
+  {
+    "gameId": 59399,
+    "season": 33,
+    "date": "2026-12-18",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 18AAA",
+    "awayGoals": 1,
+    "homeGoals": 0,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59399"
+  },
+  {
     "gameId": 60994,
     "season": 33,
     "date": "2026-12-18",
@@ -131846,6 +131890,39 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63268"
   },
   {
+    "gameId": 63366,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Golden State Elite 18AA",
+    "awayGoals": 0,
+    "homeGoals": 5,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63366"
+  },
+  {
+    "gameId": 63367,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Golden State Elite 18AA",
+    "awayGoals": 3,
+    "homeGoals": 0,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63367"
+  },
+  {
+    "gameId": 63654,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 1,
+    "homeGoals": 6,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63654"
+  },
+  {
     "gameId": 64507,
     "season": 33,
     "date": "2026-12-19",
@@ -131866,6 +131943,17 @@
     "homeGoals": 5,
     "level": "High School Girls Varsity",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64995"
+  },
+  {
+    "gameId": 65269,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 18AAA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65269"
   },
   {
     "gameId": 65386,
@@ -132187,6 +132275,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65689"
   },
   {
+    "gameId": 65694,
+    "season": 33,
+    "date": "2026-12-19",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks 13AAA",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65694"
+  },
+  {
     "gameId": 56393,
     "season": 33,
     "date": "2026-12-20",
@@ -132394,6 +132493,28 @@
     "homeGoals": 15,
     "level": "10U B West",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=58361"
+  },
+  {
+    "gameId": 59400,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Anaheim Jr. Ducks 18AAA",
+    "awayGoals": 5,
+    "homeGoals": 0,
+    "level": "18U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59400"
+  },
+  {
+    "gameId": 59419,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Golden State Elite 18AA",
+    "home": "Home",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=59419"
   },
   {
     "gameId": 59482,
@@ -133254,6 +133375,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63269"
   },
   {
+    "gameId": 63655,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63655"
+  },
+  {
+    "gameId": 63660,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 1,
+    "homeGoals": 4,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63660"
+  },
+  {
     "gameId": 64508,
     "season": 33,
     "date": "2026-12-20",
@@ -133518,6 +133661,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65690"
   },
   {
+    "gameId": 65695,
+    "season": 33,
+    "date": "2026-12-20",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks 13AAA",
+    "awayGoals": 2,
+    "homeGoals": 7,
+    "level": "13U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65695"
+  },
+  {
     "gameId": 61087,
     "season": 33,
     "date": "2026-12-21",
@@ -133527,6 +133681,17 @@
     "homeGoals": 5,
     "level": "15U AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=61087"
+  },
+  {
+    "gameId": 63368,
+    "season": 33,
+    "date": "2026-12-21",
+    "away": "Away",
+    "home": "Golden State Elite 18AA",
+    "awayGoals": 0,
+    "homeGoals": 7,
+    "level": "18U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63368"
   },
   {
     "gameId": 65367,
