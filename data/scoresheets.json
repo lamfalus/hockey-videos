@@ -133738,6 +133738,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63037"
   },
   {
+    "gameId": 63040,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Tri-Valley Lady Blue Devils 19AA",
+    "home": "San Jose Jr. Sharks Girls 19AA",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "Girls 19AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63040"
+  },
+  {
     "gameId": 63063,
     "season": 33,
     "date": "2026-12-28",
@@ -133747,6 +133758,17 @@
     "homeGoals": 0,
     "level": "Girls 16AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63063"
+  },
+  {
+    "gameId": 63064,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Anaheim Lady Ducks 16AA",
+    "home": "Goldrush Hockey Club Girls 16AA",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63064"
   },
   {
     "gameId": 63067,
