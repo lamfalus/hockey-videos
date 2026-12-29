@@ -1,5 +1,27 @@
 [
   {
+    "videoId": "xDSPkTIO3ZA",
+    "title": "Jr. Sharks Girls 12AAA vs Burnaby Wildcats, 2026-12-28",
+    "url": "https://youtu.be/xDSPkTIO3ZA",
+    "isGame": true,
+    "teamA": "Jr. Sharks Girls 12AAA",
+    "teamB": "Burnaby Wildcats",
+    "date": "2026-12-28",
+    "dateSource": "title",
+    "dateFormat": "iso",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Loss",
+      "for": 1,
+      "against": 4
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2026-12-29"
+  },
+  {
     "videoId": "hrhr6wEy5n8",
     "title": "Jr. Sharks Girls 12AAA vs Surrey Female Falcons, 2026-12-28",
     "url": "https://youtu.be/hrhr6wEy5n8",
