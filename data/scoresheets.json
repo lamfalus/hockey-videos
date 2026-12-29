@@ -134002,6 +134002,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64488"
   },
   {
+    "gameId": 64477,
+    "season": 33,
+    "date": "2026-12-29",
+    "away": "San Jose Jr. Sharks",
+    "home": "San Jose Girls Varsity",
+    "awayGoals": 11,
+    "homeGoals": 1,
+    "level": "High School Girls Varsity",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64477"
+  },
+  {
+    "gameId": 65673,
+    "season": 33,
+    "date": "2026-12-29",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AAA",
+    "awayGoals": 2,
+    "homeGoals": 4,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65673"
+  },
+  {
     "gameId": 65094,
     "season": 33,
     "date": "2027-02-20",
