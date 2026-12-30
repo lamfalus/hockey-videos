@@ -4426,6 +4426,26 @@
     "uploadDate": "2016-12-13"
   },
   {
+    "videoId": "deqZUFIVwwI",
+    "title": "#177 Lemons Sonoma Dec. '16, Sun laps 002-017",
+    "url": "https://youtu.be/deqZUFIVwwI",
+    "isGame": false,
+    "teamA": null,
+    "teamB": null,
+    "date": null,
+    "dateSource": null,
+    "dateFormat": null,
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": null,
+    "confidence": "low",
+    "flags": [
+      "no-vs"
+    ],
+    "uploadDate": "2016-12-13"
+  },
+  {
     "videoId": "n7Mqzmbh_ZM",
     "title": "#177 Lemons Sonoma Dec. '16, Sat laps 044-059",
     "url": "https://youtu.be/n7Mqzmbh_ZM",
@@ -4469,26 +4489,6 @@
     "videoId": "wAme8cpts7o",
     "title": "#177 Lemons Sonoma Dec. '16, Sat laps 072-087",
     "url": "https://youtu.be/wAme8cpts7o",
-    "isGame": false,
-    "teamA": null,
-    "teamB": null,
-    "date": null,
-    "dateSource": null,
-    "dateFormat": null,
-    "gameNum": null,
-    "isScrimmage": false,
-    "source": null,
-    "result": null,
-    "confidence": "low",
-    "flags": [
-      "no-vs"
-    ],
-    "uploadDate": "2016-12-13"
-  },
-  {
-    "videoId": "deqZUFIVwwI",
-    "title": "#177 Lemons Sonoma Dec. '16, Sun laps 002-017",
-    "url": "https://youtu.be/deqZUFIVwwI",
     "isGame": false,
     "teamA": null,
     "teamB": null,
