@@ -1,5 +1,27 @@
 [
   {
+    "videoId": "SzjDcho1psg",
+    "title": "Jr. Sharks Girls 12AAA vs Burnaby Wildcats Girls, 2026-12-30",
+    "url": "https://youtu.be/SzjDcho1psg",
+    "isGame": true,
+    "teamA": "Jr. Sharks Girls 12AAA",
+    "teamB": "Burnaby Wildcats Girls",
+    "date": "2026-12-30",
+    "dateSource": "title",
+    "dateFormat": "iso",
+    "gameNum": null,
+    "isScrimmage": false,
+    "source": null,
+    "result": {
+      "outcome": "Win",
+      "for": 2,
+      "against": 1
+    },
+    "confidence": "high",
+    "flags": [],
+    "uploadDate": "2026-12-31"
+  },
+  {
     "videoId": "WOb17NgvHjA",
     "title": "Jr. Sharks Girls 12AAA vs Langley Lightning, 2026-12-29",
     "url": "https://youtu.be/WOb17NgvHjA",
