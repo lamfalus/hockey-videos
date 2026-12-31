@@ -95755,6 +95755,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63176"
   },
   {
+    "gameId": 65572,
+    "season": 33,
+    "date": "2026-09-04",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 4,
+    "homeGoals": 2,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65572"
+  },
+  {
     "gameId": 56985,
     "season": 33,
     "date": "2026-09-05",
@@ -97414,6 +97425,17 @@
     "homeGoals": 6,
     "level": "18U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64028"
+  },
+  {
+    "gameId": 65571,
+    "season": 33,
+    "date": "2026-09-05",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 3,
+    "homeGoals": 8,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65571"
   },
   {
     "gameId": 57031,
@@ -134090,6 +134112,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63072"
   },
   {
+    "gameId": 63489,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "California Wave 16AA",
+    "awayGoals": 0,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63489"
+  },
+  {
     "gameId": 64487,
     "season": 33,
     "date": "2026-12-28",
@@ -134112,6 +134145,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64488"
   },
   {
+    "gameId": 65581,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "California Wave 16AA",
+    "awayGoals": 0,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65581"
+  },
+  {
     "gameId": 65672,
     "season": 33,
     "date": "2026-12-28",
@@ -134121,6 +134165,17 @@
     "homeGoals": 0,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65672"
+  },
+  {
+    "gameId": 63490,
+    "season": 33,
+    "date": "2026-12-29",
+    "away": "Away",
+    "home": "California Wave 16AA",
+    "awayGoals": 0,
+    "homeGoals": 2,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63490"
   },
   {
     "gameId": 64476,
@@ -134154,6 +134209,28 @@
     "homeGoals": 4,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65673"
+  },
+  {
+    "gameId": 65674,
+    "season": 33,
+    "date": "2026-12-30",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AAA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "Girls 16AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65674"
+  },
+  {
+    "gameId": 65925,
+    "season": 33,
+    "date": "2026-12-30",
+    "away": "Away",
+    "home": "California Wave 16AA",
+    "awayGoals": 0,
+    "homeGoals": 4,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65925"
   },
   {
     "gameId": 65094,
