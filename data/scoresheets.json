@@ -125664,6 +125664,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65056"
   },
   {
+    "gameId": 65927,
+    "season": 33,
+    "date": "2026-11-27",
+    "away": "Away",
+    "home": "Capistrano Coyotes",
+    "awayGoals": 1,
+    "homeGoals": 8,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65927"
+  },
+  {
     "gameId": 63487,
     "season": 33,
     "date": "2026-11-28",
@@ -125994,6 +126005,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65244"
   },
   {
+    "gameId": 65928,
+    "season": 33,
+    "date": "2026-11-28",
+    "away": "Away",
+    "home": "Capistrano Coyotes",
+    "awayGoals": 6,
+    "homeGoals": 8,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65928"
+  },
+  {
     "gameId": 64014,
     "season": 33,
     "date": "2026-11-29",
@@ -126234,6 +126256,28 @@
     "homeGoals": 2,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65245"
+  },
+  {
+    "gameId": 65929,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Away",
+    "home": "Capistrano Coyotes",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65929"
+  },
+  {
+    "gameId": 65930,
+    "season": 33,
+    "date": "2026-11-29",
+    "away": "Away",
+    "home": "Capistrano Coyotes",
+    "awayGoals": 3,
+    "homeGoals": 1,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65930"
   },
   {
     "gameId": 59704,
@@ -129514,6 +129558,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63194"
   },
   {
+    "gameId": 64723,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 6,
+    "homeGoals": 1,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64723"
+  },
+  {
+    "gameId": 64724,
+    "season": 33,
+    "date": "2026-12-11",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 6,
+    "homeGoals": 0,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64724"
+  },
+  {
     "gameId": 64774,
     "season": 33,
     "date": "2026-12-11",
@@ -129853,6 +129919,17 @@
     "homeGoals": 15,
     "level": "High School 2A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63438"
+  },
+  {
+    "gameId": 64726,
+    "season": 33,
+    "date": "2026-12-12",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 4,
+    "homeGoals": 0,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=64726"
   },
   {
     "gameId": 64776,
@@ -133903,6 +133980,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65654"
   },
   {
+    "gameId": 60036,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "San Jose Jr. Sharks Girls",
+    "home": "Home",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60036"
+  },
+  {
     "gameId": 63038,
     "season": 33,
     "date": "2026-12-27",
@@ -134022,6 +134110,28 @@
     "homeGoals": 1,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65671"
+  },
+  {
+    "gameId": 65682,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 16AA",
+    "awayGoals": 3,
+    "homeGoals": 2,
+    "level": "Girls 16AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65682"
+  },
+  {
+    "gameId": 60037,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls",
+    "awayGoals": 2,
+    "homeGoals": 3,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60037"
   },
   {
     "gameId": 63037,
@@ -134156,6 +134266,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65581"
   },
   {
+    "gameId": 65629,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls",
+    "awayGoals": 4,
+    "homeGoals": 1,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65629"
+  },
+  {
     "gameId": 65672,
     "season": 33,
     "date": "2026-12-28",
@@ -134165,6 +134286,17 @@
     "homeGoals": 0,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65672"
+  },
+  {
+    "gameId": 60038,
+    "season": 33,
+    "date": "2026-12-29",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60038"
   },
   {
     "gameId": 63490,
@@ -134211,6 +134343,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65673"
   },
   {
+    "gameId": 60039,
+    "season": 33,
+    "date": "2026-12-30",
+    "away": "Away",
+    "home": "San Jose Jr. Sharks Girls",
+    "awayGoals": 1,
+    "homeGoals": 2,
+    "level": "Girls 12AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=60039"
+  },
+  {
     "gameId": 65674,
     "season": 33,
     "date": "2026-12-30",
@@ -134231,6 +134374,17 @@
     "homeGoals": 4,
     "level": "16U AA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65925"
+  },
+  {
+    "gameId": 65926,
+    "season": 33,
+    "date": "2026-12-31",
+    "away": "Away",
+    "home": "California Wave 16AA",
+    "awayGoals": 0,
+    "homeGoals": 3,
+    "level": "16U AA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65926"
   },
   {
     "gameId": 65094,
