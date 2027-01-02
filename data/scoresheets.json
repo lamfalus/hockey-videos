@@ -134387,6 +134387,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65926"
   },
   {
+    "gameId": 62705,
+    "season": 33,
+    "date": "2027-01-01",
+    "away": "San Jose Jr. Sharks 15AAA",
+    "home": "Los Angeles Jr. Kings 15AAA",
+    "awayGoals": 3,
+    "homeGoals": 0,
+    "level": "15U AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62705"
+  },
+  {
     "gameId": 65094,
     "season": 33,
     "date": "2027-02-20",
