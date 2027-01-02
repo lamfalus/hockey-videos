@@ -111639,6 +111639,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=62977"
   },
   {
+    "gameId": 63100,
+    "season": 33,
+    "date": "2026-10-17",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 1,
+    "homeGoals": 3,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63100"
+  },
+  {
     "gameId": 63110,
     "season": 33,
     "date": "2026-10-17",
@@ -113210,6 +113221,17 @@
     "homeGoals": 10,
     "level": "High School 2A",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63189"
+  },
+  {
+    "gameId": 63277,
+    "season": 33,
+    "date": "2026-10-23",
+    "away": "Away",
+    "home": "St John Bosco",
+    "awayGoals": 3,
+    "homeGoals": 9,
+    "level": "High School 2A",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=63277"
   },
   {
     "gameId": 63302,
@@ -134123,6 +134145,28 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65682"
   },
   {
+    "gameId": 65683,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 19AAA",
+    "awayGoals": 4,
+    "homeGoals": 3,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65683"
+  },
+  {
+    "gameId": 65684,
+    "season": 33,
+    "date": "2026-12-27",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 19AAA",
+    "awayGoals": 9,
+    "homeGoals": 1,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65684"
+  },
+  {
     "gameId": 60037,
     "season": 33,
     "date": "2026-12-28",
@@ -134288,6 +134332,17 @@
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65672"
   },
   {
+    "gameId": 65685,
+    "season": 33,
+    "date": "2026-12-28",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 19AAA",
+    "awayGoals": 6,
+    "homeGoals": 1,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65685"
+  },
+  {
     "gameId": 60038,
     "season": 33,
     "date": "2026-12-29",
@@ -134341,6 +134396,17 @@
     "homeGoals": 4,
     "level": "Girls 16AAA",
     "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65673"
+  },
+  {
+    "gameId": 65686,
+    "season": 33,
+    "date": "2026-12-29",
+    "away": "Away",
+    "home": "Anaheim Lady Ducks 19AAA",
+    "awayGoals": 1,
+    "homeGoals": 1,
+    "level": "Girls 19AAA",
+    "url": "https://stats.caha.timetoscore.com/generate-scorecard.php?game_id=65686"
   },
   {
     "gameId": 60039,
